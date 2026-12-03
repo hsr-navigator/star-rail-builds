@@ -18,7 +18,7 @@
           "name": "in-the-night",
           "superimposition": 1,
           "note": {
-            "en": "Requires investment into SPD stat. His A6 trace granting 10% SPD, making SPD investment easier."
+            "en": "Requires investment into SPD. However, his A6 trace grants 10% SPD, making SPD investment easier."
           }
         },
         {
@@ -44,7 +44,7 @@
           "name": "swordplay",
           "superimposition": 5,
           "note": {
-            "en": "Assuming minimal target swap."
+            "en": "Assuming minimal target swapping."
           }
         }
       ]

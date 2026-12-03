@@ -4,8 +4,7 @@
         "en": "Support",
         "ru": "Саппорт"
     },
-    "notes": [
-    ],
+    "notes": [],
     "overview": {
         "summary": {
             "en": "- Asta gains a stack of \"Charging\" for every different enemy hit by Asta. She gains 2 stacks if hitting an enemy with Fire Weakness. Each stack of \"Charging\" increases the team's ATK, up to 5 stacks. From her second turn onward, 3 stacks of \"Charging\" are removed.",
@@ -17,8 +16,8 @@
                 "ru": "E4 > E1 = E6"
             },
             "details": {
-                "en": "## Notable Eidolons\n ### E4 > E1 = E6\n- E4 boosts Ultimate uptime.\n- E1 and E6 boost \"Charge\" uptime.",
-                "ru": "## Важные Эйдолоны\n ### E4 > E1 = E6\n- E4 увеличивает время действия её сверхспособности.\n- E1 и E6 улучшают время действия статуса Заярад."
+                "en": "- E4 boosts Ultimate uptime.\n- E1 and E6 boost \"Charge\" uptime.",
+                "ru": "- E4 увеличивает время действия её сверхспособности.\n- E1 и E6 улучшают время действия статуса Заярад."
             }
         }
     }

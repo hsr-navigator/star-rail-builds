@@ -13,11 +13,7 @@
                 {
                     "name": "skill",
                     "note_group": "traces"
-                }
-            ]
-        },
-        {
-            "items": [
+                },
                 {
                     "name": "ultimate",
                     "note_group": "traces"
@@ -28,7 +24,9 @@
             "items": [
                 {
                     "name": "basic",
-                    "note_group": "traces"
+                    "note": {
+                        "en": "Basic ATK can be ignored."
+                    }
                 }
             ]
         }

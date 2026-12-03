@@ -5,10 +5,6 @@
         "ru": "Батарейка"
     },
     "notes": [
-        {
-            "en": "Her own damage is not important for this build, the only Traces you need to unlock are A2: Rock ‘n’ Roll and A4: String Vibration.",
-            "ru": "Для этого билда её собственный урон не важен, вам нужно разблокировать только A2: Рок-н-ролл и A4: Вибрация струн."
-        }
     ],
     "overview": {
         "summary": {
@@ -17,11 +13,11 @@
         },
         "notable_eidolons": {
             "priority": {
-                "en": "E2 & E4",
-                "ru": "E2 и E4"
+                "en": "E2, E4",
+                "ru": "E2, E4"
             },
             "details": {
-                "en": "- E2 significantly boosts her Energy regeneration, which is a baseline need for her to perform well with The Herta.\n- Her E4 helps her extend the duration of Shock when using her Ultimate.",
+                "en": "- E2 significantly boosts her Energy Regeneration, which is a baseline need for her to perform well with The Herta.\n- Her E4 extends the duration of Shock when using her Ultimate.",
                 "ru": "- E2 значительно увеличивает скорость восстановления энергии, что является базовым условием для эффективной игры за Герту.\n- E4 помогает ей продлить действие эффекта «Шок» при использовании ультимейта."
             }
         }

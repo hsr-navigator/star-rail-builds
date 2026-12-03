@@ -3,16 +3,25 @@
         {
             "items": [
                 {
-                    "name": "talent"
+                    "name": "talent",
+                    "note_group": "traces",
+                    "note": {
+                        "en": "Her own damage is not important for this build, the only Traces you need to unlock are A2: Rock ‘n’ Roll and A4: String Vibration.",
+                        "ru": "Для этого билда её собственный урон не важен, вам нужно разблокировать только A2: Рок-н-ролл и A4: Вибрация струн."
+                    }
+
                 },
                 {
-                    "name": "ultimate"
+                    "name": "ultimate",
+                    "note_group": "traces"
                 },
                 {
-                    "name": "skill"
+                    "name": "skill",
+                    "note_group": "traces"
                 },
                 {
-                    "name": "basic"
+                    "name": "basic",
+                    "note_group": "traces"
                 }
             ]
         }
