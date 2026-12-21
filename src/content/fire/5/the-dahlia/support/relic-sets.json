@@ -57,6 +57,22 @@
                 {
                     "items": [
                         {
+                            "name": "subspace-asc-center",
+                            "pieces": 2,
+                            "note": {
+                                "en": "Preferred over [[set:forge]] if [[character:fugue]] does not hold it. [[character:fugue]] should hold it if she can reach 220 [[stat:be]] in combat."
+
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "groups": [
+                {
+                    "items": [
+                        {
                             "name": "vonwacq",
                             "pieces": 2
                         }
