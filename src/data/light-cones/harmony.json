@@ -1,4 +1,42 @@
 {
+    "shine-bright-like-her": {
+        "rarity": 5,
+        "version_released": "4.8",
+        "source": "limited-warp",
+        "passive": {
+            "en": "Increases the wearer's ATK by {{value}}%. After the wearer uses their Ultimate, advances all allies' actions by 24%, and the wearer gains \"Our Melody,\" which increases all allies' CRIT DMG by {{value}}%, lasting for 4 turn(s)."
+        },
+        "s1": [
+            36,
+            24
+        ],
+        "s2": [
+            "6.5",
+            17
+        ],
+        "s3": [
+            "7.0",
+            19
+        ],
+        "s4": [
+            "7.5",
+            21
+        ],
+        "s5": [
+            "8.0",
+            24
+        ],
+        "level_1": {
+            "hp": 43,
+            "atk": 26,
+            "def": 24
+        },
+        "level_max": {
+            "hp": 952,
+            "atk": 582,
+            "def": 529
+        }
+    },
     "a-grounded-ascent": {
         "rarity": 5,
         "version_released": "2.7",

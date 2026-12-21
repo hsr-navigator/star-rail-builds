@@ -1,4 +1,57 @@
 {
+    "no-shifts-on-rainy-days": {
+        "rarity": 5,
+        "version_released": "4.8",
+        "source": "limited-warp",
+        "passive": {
+            "en": "Increases the wearer's CRIT DMG by {{value}}% and Energy Regeneration Rate by {{value}}%. When the wearer uses a Basic ATK, they gain \"Snack,\" lasting for 2 turns. While \"Snack\" is active, the wearer's ATK increases by {{value}}%. At the start of battle or when the wearer uses their Ultimate, they gain \"Iced Drink,\" lasting for 3 turns. While \"Iced Drink\" is active, Basic ATK and Ultimate DMG dealt by the wearer ignores {{value}}% of the target's DEF. When the wearer has both \"Snack\" and \"Iced Drink\" simultaneously, they additionally gain \"Good Mood,\" and Basic ATK and Ultimate DMG dealt additionally ignores {{value}}% of the target's DEF."
+        },
+        "s1": [
+            24,
+            12,
+            20,
+            12,
+            12
+        ],
+        "s2": [
+            28,
+            14,
+            23,
+            14,
+            14
+        ],
+        "s3": [
+            32,
+            16,
+            26,
+            16,
+            16
+        ],
+        "s4": [
+            36,
+            18,
+            29,
+            18,
+            18
+        ],
+        "s5": [
+            40,
+            20,
+            32,
+            20,
+            20
+        ],
+        "level_1": {
+            "hp": 43,
+            "atk": 26,
+            "def": 24
+        },
+        "level_max": {
+            "hp": 952,
+            "atk": 582,
+            "def": 529
+        }
+    },
     "a-trail-of-bygone-blood": {
         "rarity": 4,
         "version_released": "3.4",

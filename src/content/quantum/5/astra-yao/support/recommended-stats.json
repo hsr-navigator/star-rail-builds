@@ -1,0 +1,20 @@
+{
+    "stats": [
+        {
+            "name": "atk%",
+            "recommended": "3000+"
+        },
+        {
+            "name": "spd",
+            "recommended": "160+"
+        },
+        {
+            "name": "cr",
+            "recommended": "50%"
+        },
+        {
+            "name": "cd",
+            "recommended": "100%+"
+        }
+    ]
+}

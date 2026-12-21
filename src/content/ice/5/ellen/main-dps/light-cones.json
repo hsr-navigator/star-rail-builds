@@ -1,0 +1,52 @@
+{
+    "light_cones": [
+        {
+            "items": [
+                {
+                    "name": "no-shifts-on-rainy-days",
+                    "superimposition": 1
+                }
+            ]
+        },
+        {
+            "items": [
+                {
+                    "name": "thus-burns-the-dawn",
+                    "superimposition": 1
+                }
+            ]
+        },
+        {
+            "items": [
+                {
+                    "name": "brighter-than-the-sun",
+                    "superimposition": 1
+                }
+            ]
+        },
+        {
+            "items": [
+                {
+                    "name": "i-am-as-you-behold",
+                    "superimposition": 1
+                }
+            ]
+        },
+        {
+            "items": [
+                {
+                    "name": "aeon",
+                    "superimposition": 5
+                }
+            ]
+        },
+        {
+            "items": [
+                {
+                    "name": "a-secret-vow",
+                    "superimposition": 5
+                }
+            ]
+        }
+    ]
+}
