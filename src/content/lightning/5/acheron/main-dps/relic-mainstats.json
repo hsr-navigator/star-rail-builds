@@ -7,8 +7,13 @@
             "atk%"
         ],
         "planar_sphere": [
-            "lightning-dmg",
-            "atk%"
+            "atk%",
+            {
+                "name": "lightning-dmg",
+                "note": {
+                    "en": "Use this only if [[character:robin-summeretto]] is on the team"
+                }
+            }
         ],
         "link_rope": [
             "atk%"
