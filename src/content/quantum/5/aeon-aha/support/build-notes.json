@@ -8,7 +8,7 @@
     ],
     "overview": {
         "summary": {
-            "en": ""
+            "en": "- [[character:aha]] is an Elation support, giving great damage amplification to Elation teams. THEIR Skill designates one ally other than THEMSELF to gain the \"Emanator of Elation\" state, increasing their Elation by 20%, and casts a Follow-Up ATK, recovering a Skill Point.\n- [[character:aha]]'s Ultimate requires 8 \"Wishpower\" to cast, overflowing to 10. \"Wishpower\" is obtained when [[character:aha]] uses THEIR Skill, when THEY gets healed or shielded (once per Ultimate), at the start of the \"Emanator of Elation\"'s turn, and when Punchline hits 40 (once per Aha Instant). THEY also grants all allies 40% CRIT DMG when Punchline hits 40.\n- THEIR Ultimate advances Aha Instant's action by 20%, and [[character:aha]] gains the \"Faces of Elation\" state, for 3 turns, while dealing Elation DMG to all enemies.\n- \"Faces of Elation\" grants all Elation characters specific buffs.\n- When [[character:aha]] is on the team, when allies deal damage to enemies, they are afflicted with \"Elation Debt\", equal to 25% of the damage dealt. \"Elation Debt\" reduces enemies' Max HP, up to 10% (specifically useful for bosses with multiple HP bars)\n- Owning [[character:aha]], regardless of whether THEY are in the team or not, makes Aha Instant's base SPD equal to [[character:aha]]'s base SPD instead."
         },
         "investment_priority": {
             "priority": {
