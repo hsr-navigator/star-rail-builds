@@ -4,7 +4,8 @@
         "version_released": "4.8",
         "source": "limited-warp",
         "passive": {
-            "en": "Increases the wearer's CRIT DMG by {{value}}% and Energy Regeneration Rate by {{value}}%. When the wearer uses a Basic ATK, they gain \"Snack,\" lasting for 2 turns. While \"Snack\" is active, the wearer's ATK increases by {{value}}%. At the start of battle or when the wearer uses their Ultimate, they gain \"Iced Drink,\" lasting for 3 turns. While \"Iced Drink\" is active, Basic ATK and Ultimate DMG dealt by the wearer ignores {{value}}% of the target's DEF. When the wearer has both \"Snack\" and \"Iced Drink\" simultaneously, they additionally gain \"Good Mood,\" and Basic ATK and Ultimate DMG dealt additionally ignores {{value}}% of the target's DEF."
+            "en": "Increases the wearer's CRIT DMG by {{value}}% and Energy Regeneration Rate by {{value}}%. When the wearer uses a Basic ATK, they gain \"Snack,\" lasting for 2 turns. While \"Snack\" is active, the wearer's ATK increases by {{value}}%. At the start of battle or when the wearer uses their Ultimate, they gain \"Iced Drink,\" lasting for 3 turns. While \"Iced Drink\" is active, Basic ATK and Ultimate DMG dealt by the wearer ignores {{value}}% of the target's DEF. When the wearer has both \"Snack\" and \"Iced Drink\" simultaneously, they additionally gain \"Good Mood,\" and Basic ATK and Ultimate DMG dealt additionally ignores {{value}}% of the target's DEF.",
+            "cht": "使裝備者的暴擊傷害提高{{value}}%，能量恢復效率提高{{value}}%。裝備者發動普通攻擊時，獲得【零食】，持續2回合。持有【零食】時，裝備者的攻擊力提高{{value}}%。裝備者戰鬥開始時或施放終結技時，獲得【冰飲】，持續3回合。持有【冰飲】時，裝備者造成的普通攻擊和終結技傷害無視目標{{value}}%的防禦力。同時持有【零食】和【冰飲】時，額外獲得【好心情】，造成的普通攻擊和終結技傷害額外無視目標{{value}}%的防禦力。"
         },
         "s1": [
             24,
