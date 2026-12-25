@@ -7,14 +7,17 @@
     ],
     "overview": {
         "summary": {
-            "en": "- Astra Yao is a Support. Her skill gives a teamwide ATK% boost, while her Ultimate deals damage to all enemies, while casting a Zone which increases the damage enemies take, and dealing minor damage to them when they are hit with a Basic ATK.\n- She increases the team's Basic ATK damage, while also dealing some Basic ATK damage herself, through her Enhanced Basic ATK\n- Astra Yao is a tailor made support for Ellen; when Ellen is on the team, when casting Astra Yao's Ultimate, she also casts her Enhanced Basic ATK, and Ellen casts her Basic ATK and her Enhanced Basic ATK.\n- If Ellen is not on the team, Astra Yao gains 40 Energy after casting her Ultimate"
+            "en": "- Astra Yao is a Support. Her skill gives a teamwide ATK% boost, while her Ultimate deals damage to all enemies, while casting a Zone which increases the damage enemies take, and dealing minor damage to them when they are hit with a Basic ATK.\n- She increases the team's Basic ATK damage, while also dealing some Basic ATK damage herself, through her Enhanced Basic ATK\n- Astra Yao is a tailor made support for Ellen; when Ellen is on the team, when casting Astra Yao's Ultimate, she also casts her Enhanced Basic ATK, and Ellen casts her Basic ATK and her Enhanced Basic ATK.\n- If Ellen is not on the team, Astra Yao gains 40 Energy after casting her Ultimate",
+            "cht": "- 耀嘉音是個以輔助普攻主C為主的通用輔助。她的戰技能給全隊攻擊力%增益，終結技可以造成群傷並且展開結界使敵人受到更高上海，同時耀嘉音在隊友普攻時也能造成附加傷害。\n- 她主要提高全隊的普攻傷害，並且也能通過強化普攻來攻擊敵人。\n- 耀嘉音是為艾蓮量身定製的輔助；若艾蓮在隊伍中，耀嘉音使用終結技時，也能觸發自身的強化普攻，接上艾蓮的普攻 + 強化普攻。\n- 若艾蓮不在隊伍中，耀嘉音使用終結技後恢復40點能量。"
         },
         "investment_priority": {
             "priority": {
-                "en": "E1 > S1"
+                "en": "E1 > S1",
+                "cht": "星魂1 >= 光錐疊影1"
             },
             "details": {
-                "en": "- "
+                "en": "- ",
+                "cht": "若以搭配艾蓮為主，星魂1的提升是更明顯的。[[light-cone:shine-bright-like-her]]由於有全隊行動提前的效果，長線來看則更保值。"
             }
         }
     }
