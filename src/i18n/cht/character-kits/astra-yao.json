@@ -1,0 +1,211 @@
+{
+  "id": "astra-yao",
+  "name": "耀嘉音",
+  "rarity": 5,
+  "type": "quantum",
+  "path": "harmony",
+  "version_released": "4.8",
+  "max_energy": 240,
+  "level_80_stats": {
+    "hp": 1242,
+    "atk": 659,
+    "def": 509,
+    "spd": 99
+  },
+  "abilities": {
+    "basic": {
+      "type": "Basic ATK",
+      "name": "Pirouette Pianissimo",
+      "tag": "Single Target",
+      "energy_gain": 20,
+      "break": 10,
+      "min_level": 1,
+      "max_level": 7,
+      "default_level": 6,
+      "description_template": "Deals Quantum DMG equal to {{scaling1}}% of Astra Yao's ATK to one designated enemy.",
+      "scaling": {
+        "scaling1": [
+          50, 60, 70, 80, 90, 100, 110
+        ]
+      },
+      "variants": [
+        {
+          "type": "Enhanced Basic ATK",
+          "name": "Cadenza Cascade",
+          "tag": "AoE",
+          "energy_gain": 20,
+          "break_aoe": 20,
+          "min_level": 1,
+          "max_level": 7,
+          "default_level": 6,
+          "description_template": "Deals Quantum DMG equal to {{scaling1}}% of Astra Yao's ATK to all enemies.",
+          "scaling": {
+            "scaling1": [
+              80, 96, 112, 128, 144, 160, 176
+            ]
+          }
+        },
+        {
+          "type": "Enhanced Basic ATK",
+          "name": "Minuet Pianissimo",
+          "tag": "Blast",
+          "energy_gain": 20,
+          "break_main": 20,
+          "break_adjacent": 10,
+          "min_level": 1,
+          "max_level": 7,
+          "default_level": 6,
+          "description_template": "Deals Quantum DMG equal to {{scaling1}}% of Astra Yao's ATK to a designated enemy, and Quantum DMG equal to {{scaling2}}% of Astra Yao's ATK to adjacent targets.",
+          "scaling": {
+            "scaling1": [
+              90, 108, 126, 144, 162, 180, 198
+            ],
+            "scaling2": [
+              45, 54, 63, 72, 81, 90, 99
+            ]
+          }
+        }
+      ]
+    },
+    "skill": {
+      "type": "Skill",
+      "name": "Shine for You in Every Hue",
+      "tag": "Support",
+      "energy_gain": 30,
+      "min_level": 1,
+      "max_level": 12,
+      "default_level": 10,
+      "description_template": "Increases the ATK of all ally targets by an amount equal to {{scaling1}}% of Astra Yao's ATK plus {{scaling2}}, and enhances Astra Yao's Basic ATK into \"Cadenza Cascade,\" lasting for 3 turn(s). At the start of this unit's every turn, this duration decreases by 1.",
+      "scaling": {
+        "scaling1": [
+            12, 13.2, 14.4, 15.6, 16.8, 18, 19.5, 21, 22.5, 24, 25.2, 26.4
+        ],
+        "scaling2": [
+            150, 165, 180, 195, 210, 225, 243.75, 262.5, 281.25, 300, 315, 330
+        ]
+      }
+    },
+    "ultimate": {
+      "type": "Ultimate",
+      "name": "Astral Encore",
+      "tag": "AoE",
+      "energy_cost": 240,
+      "energy_gain": 5,
+      "break_aoe": 20,
+      "min_level": 1,
+      "max_level": 12,
+      "default_level": 10,
+      "description_template": "Deals Quantum DMG equal to {{scaling1}}% of Astra Yao's ATK to all enemies and deploys a Zone that lasts for 4 turn(s). At the start of this unit's every turn, the Zone's duration decreases by 1. While the Zone is active, DMG taken by all enemies increases by {{scaling2}}%. After an ally character uses a Basic ATK to attack enemies, Astra Yao deals 1 instance of Quantum Additional DMG equal to {{scaling3}}% of her ATK to the target hit by this Basic ATK.",
+      "scaling": {
+        "scaling1": [
+            160, 176, 192, 208, 224, 240, 260, 280, 300, 320, 336, 352
+        ],
+        "scaling2": [
+            16, 17.6, 19.2, 20.8, 22.4, 24, 26, 28, 30, 32, 33.6, 35.2
+        ],
+        "scaling3": [
+            20, 22, 24, 26, 28, 30, 32.5, 35, 37.5, 40, 42, 44
+        ]
+      }
+    },
+    "talent": {
+      "type": "Talent",
+      "name": "Play the Galaxy's Message",
+      "tag": "Enhance",
+      "min_level": 1,
+      "max_level": 12,
+      "default_level": 10,
+      "description_template": "When an ally target attacks an enemy, Astra Yao gains 1 \"Syncopation.\" Each \"Syncopation\" increases DMG dealt by all ally targets' Basic ATK by {{scaling1}}%. This effect lasts for 3 turn(s), and its duration decreases by 1 at the start of this unit's every turn. Astra Yao can gain a maximum of 10 \"Syncopation.\"",
+      "scaling": {
+        "scaling1": [
+            2.5, 2.75, 3, 3.25, 3.5, 3.75, 4.0625, 4.375, 4.6875, 5, 5.25, 5.5
+        ]
+      },
+      "variants": [
+        {
+          "type": "Talent",
+          "name": "Zoned In on Zero",
+          "tag": "Enhance",
+          "description": "When Ellen is in the team:\nAfter Astra Yao uses her Ultimate, dispels Crowd Control debuffs on Ellen, then triggers \"Zoned In on Zero,\" automatically uses \"Cadenza Cascade\" 1 time, then immediately triggers Ellen's \"Saw Teeth Trimming,\" additionally granting Ellen 1 point of \"Shark's Gotta Bite.\" After this \"Saw Teeth Trimming\" attack ends, it triggers Ellen's \"Ice Sea Diving\" 1 more time.\nAfter Ellen uses her Ultimate, dispels Crowd Control debuffs on Astra Yao, then triggers \"Zoned In on Zero,\" automatically uses \"Ice Sea Diving\" 1 time, immediately triggers Astra Yao's \"Minuet Pianissimo,\" and grants Astra Yao 1 extra turn in which an Ultimate can be inserted.\nWhen Ellen is not in the team: After Astra Yao uses her Ultimate, additionally regenerates 40 Energy."
+        }
+      ]
+    },
+
+    "technique": {
+      "type": "Technique",
+      "name": "An Overture in Reverie",
+      "tag": "Support",
+      "description": "After using Technique, automatically triggers Skill 1 time at the start of the next battle. This trigger does not consume Skill Points."
+    }
+  },
+
+  "major_traces": {
+    "2": {
+      "name": "Fantasia Scale",
+      "description": "Increases CRIT Rate by 50%. When Astra Yao's ATK exceeds 2000, for every 200 ATK above that, increases this unit's CRIT DMG by 20%, up to a max increase of 200%."
+    },
+
+    "4": {
+      "name": "Filigree Aria",
+      "description": "When using \"Cadenza Cascade,\" additionally regenerates 10 Energy."
+    },
+
+    "6": {
+      "name": "Nevernight Tour",
+      "description": "When an ally target uses Basic ATK, Astra Yao additionally gains 1 \"Syncopation.\" While possessing \"Syncopation,\" DMG dealt by all ally targets increases by 40%."
+    }
+  },
+
+  "stat_bonuses": [
+    {
+      "stat": "ATK",
+      "value": "+18%"
+    },
+    {
+      "stat": "SPD",
+      "value": "+5"
+    },
+    {
+      "stat": "Quantum DMG",
+      "value": "+22.4%"
+    }
+  ],
+
+  "eidolons": [
+    {
+      "level": 1,
+      "name": "Her Drumbeat Moves the Stars",
+      "description": "While the Zone is active, after an ally character uses an attack that deals Basic ATK DMG, they additionally deal 1 instance of True DMG equal to 24% of the total DMG of this attack to the hit target with the highest current HP. The Energy regeneration effect of the Trace \"Filigree Aria\" increases to 20."
+    },
+
+    {
+      "level": 2,
+      "name": "The Sun Sets in Her Eyes",
+      "description": "The Skill increases the ATK of all allies by an amount equal to 12% of Astra Yao's ATK. Each \"Syncopation\" additionally increases all allies' CRIT DMG by 4%, up to a max increase of 40%."
+    },
+
+    {
+      "level": 3,
+      "name": "Shh, the Wind Has Ears",
+      "description": "Skill Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15."
+    },
+
+    {
+      "level": 4,
+      "name": "Toasted Alone on Both Sides",
+      "description": "The DMG multiplier of \"Cadenza Cascade\" increases by 60% of the original multiplier, and the DMG multiplier of the Ultimate increases by 100% of the original multiplier."
+    },
+
+    {
+      "level": 5,
+      "name": "The Stylus Scripts Her Soul",
+      "description": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10."
+    },
+
+    {
+      "level": 6,
+      "name": "Until the Footlights Flare",
+      "description": "While the Zone is active, all ally targets' All-Type RES PEN increases by 20%. After Astra Yao uses her Ultimate, regenerates a fixed 240 Energy. This effect can be triggered again after every 4 Ultimate(s) used. At the start of combat, Astra Yao gains 10 \"Syncopation.\""
+    }
+  ]
+}
