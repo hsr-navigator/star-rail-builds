@@ -1,20 +1,23 @@
 {
     "best": true,
     "name": {
-        "en": "Main DPS"
+        "en": "Main DPS",
+        "cht": "主C"
     },
     "notes": [
     ],
     "overview": {
         "summary": {
-            "en": "- Ellen is a Blast-DPS relying on her Enhanced Basic ATK. She unlocks her Enhanced Basic ATK by having 3 or more stacks of \"Shark's Gotta Bite\", that Ellen gets by having teammates using Basic ATK, Skill or Ultimate to attack enemy targets. When she casts her Enhanced Basic ATK, Ellen consumes all stacks of \"Shark's Gotta Bite\"\n- If Astra Yao is on the team, when Ellen casts her Ultimate, she also casts her Enhanced Basic ATK, while triggering Astra Yao's Enhanced Basic ATK. When Astra Yao casts her Ultimate, Astra Yao casts her Enhanced Basic ATK, and Ellen casts her Basic ATK, with her Enhanced Basic ATK, without consuming \"Shark's Gotta Bite\".\n- Ellen is very reliant on Astra Yao, due to the special effects they give to each other\n- Ellen fights alongside \"Sharkboo\", which has a SPD of 200, and each time they act, they launch a Follow-Up ATK, while also giving Ellen a stack of \"Shark's Gotta Bite\"."
+            "en": "- Ellen is a Blast-DPS relying on her Enhanced Basic ATK. She unlocks her Enhanced Basic ATK by having 3 or more stacks of \"Shark's Gotta Bite\", that Ellen gets by having teammates using Basic ATK, Skill or Ultimate to attack enemy targets. When she casts her Enhanced Basic ATK, Ellen consumes all stacks of \"Shark's Gotta Bite\"\n- If Astra Yao is on the team, when Ellen casts her Ultimate, she also casts her Enhanced Basic ATK, while triggering Astra Yao's Enhanced Basic ATK. When Astra Yao casts her Ultimate, Astra Yao casts her Enhanced Basic ATK, and Ellen casts her Basic ATK, with her Enhanced Basic ATK, without consuming \"Shark's Gotta Bite\".\n- Ellen is very reliant on Astra Yao, due to the special effects they give to each other\n- Ellen fights alongside \"Sharkboo\", which has a SPD of 200, and each time they act, they launch a Follow-Up ATK, while also giving Ellen a stack of \"Shark's Gotta Bite\".",
+            "cht": "- 艾蓮是個以強化普攻為主要輸出手段的擴散主C。當艾蓮通過隊友普攻、戰技、終結技獲取【咬合力】達到3層或以上時，艾蓮解鎖強化普攻。當她發動強化普攻，艾蓮會消耗所有【咬合力】造成高額傷害。\n- 當耀嘉音在隊伍中，艾蓮發動終結技時，她也隨後發動強化普攻，再接著觸發耀嘉音的強化普攻，並進入耀嘉音額外回合。當耀嘉音發動終結技，耀嘉音緊接著發動強化普攻，艾蓮隨後發動不消耗【咬合力】的強化普攻。\n- 艾蓮一定程度上很依賴耀嘉音，主要因為她們之間的聯動效果。\n- 艾蓮和【鯊牙布】一起戰斗。【鯊牙布】有著200初始速度，並且每次行動都發動追加攻擊，並給艾蓮疊上 1 層【咬合力】。"
         },
         "investment_priority": {
             "priority": {
-                "en": "E1 > S1"
+                "en": "E1 > S1",
+                "cht": "星魂1 > 光錐疊影1"
             },
             "details": {
-                "en": "- "
+                "en": "- 星魂1除了讓艾蓮不再需要考慮是否決定用戰技或強化普攻，在攻擊頻率和傷害都有不小的提升。光錐則主要是下位替代也不少，自然不是最優先考慮。"
             }
         }
     }
