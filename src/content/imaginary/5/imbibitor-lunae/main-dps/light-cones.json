@@ -3,7 +3,7 @@
         {
             "items": [
                 {
-                    "name": "brighter-than-the-sun",
+                    "name": "no-shifts-on-rainy-days",
                     "superimposition": 1
                 }
             ]
@@ -11,7 +11,7 @@
         {
             "items": [
                 {
-                    "name": "no-shifts-on-rainy-days",
+                    "name": "brighter-than-the-sun",
                     "superimposition": 1
                 }
             ]
