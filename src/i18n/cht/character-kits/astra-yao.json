@@ -14,15 +14,15 @@
   },
   "abilities": {
     "basic": {
-      "type": "Basic ATK",
-      "name": "Pirouette Pianissimo",
-      "tag": "Single Target",
+      "type": "普通攻擊",
+      "name": "旋足，躍動輕音",
+      "tag": "單體攻擊",
       "energy_gain": 20,
       "break": 10,
       "min_level": 1,
       "max_level": 7,
       "default_level": 6,
-      "description_template": "Deals Quantum DMG equal to {{scaling1}}% of Astra Yao's ATK to one designated enemy.",
+      "description_template": "對指定敵方單體造成等同於耀嘉音{{scaling1}}%攻擊力的量子屬性傷害。",
       "scaling": {
         "scaling1": [
           50, 60, 70, 80, 90, 100, 110
@@ -30,15 +30,15 @@
       },
       "variants": [
         {
-          "type": "Enhanced Basic ATK",
-          "name": "Cadenza Cascade",
-          "tag": "AoE",
+          "type": "強化普通攻擊",
+          "name": "高歌，傾落華彩",
+          "tag": "群體攻擊",
           "energy_gain": 20,
           "break_aoe": 20,
           "min_level": 1,
           "max_level": 7,
           "default_level": 6,
-          "description_template": "Deals Quantum DMG equal to {{scaling1}}% of Astra Yao's ATK to all enemies.",
+          "description_template": "對敵方全體造成等同於耀嘉音{{scaling1}}%攻擊力的量子屬性傷害。",
           "scaling": {
             "scaling1": [
               80, 96, 112, 128, 144, 160, 176
@@ -46,16 +46,16 @@
           }
         },
         {
-          "type": "Enhanced Basic ATK",
-          "name": "Minuet Pianissimo",
-          "tag": "Blast",
+          "type": "強化普通攻擊",
+          "name": "共舞，躍動輕音",
+          "tag": "擴散",
           "energy_gain": 20,
           "break_main": 20,
           "break_adjacent": 10,
           "min_level": 1,
           "max_level": 7,
           "default_level": 6,
-          "description_template": "Deals Quantum DMG equal to {{scaling1}}% of Astra Yao's ATK to a designated enemy, and Quantum DMG equal to {{scaling2}}% of Astra Yao's ATK to adjacent targets.",
+          "description_template": "對指定敵方單體造成等同於耀嘉音{{scaling1}}%攻擊力的量子屬性傷害，對相鄰目標造成等同於耀嘉音{{scaling2}}%攻擊力的量子屬性傷害。",
           "scaling": {
             "scaling1": [
               90, 108, 126, 144, 162, 180, 198
@@ -68,14 +68,14 @@
       ]
     },
     "skill": {
-      "type": "Skill",
-      "name": "Shine for You in Every Hue",
-      "tag": "Support",
+      "type": "戰技",
+      "name": "虹光為你閃耀",
+      "tag": "輔助",
       "energy_gain": 30,
       "min_level": 1,
       "max_level": 12,
       "default_level": 10,
-      "description_template": "Increases the ATK of all ally targets by an amount equal to {{scaling1}}% of Astra Yao's ATK plus {{scaling2}}, and enhances Astra Yao's Basic ATK into \"Cadenza Cascade,\" lasting for 3 turn(s). At the start of this unit's every turn, this duration decreases by 1.",
+      "description_template": "使我方全體目標攻擊力提高，提高數值相當於耀嘉音攻擊力的{{scaling1}}%+{{scaling2}}點，同時使耀嘉音普通攻擊強化為【高歌，傾落華彩】，持續3回合，自身每回合開始時持續回合數減1。",
       "scaling": {
         "scaling1": [
             12, 13.2, 14.4, 15.6, 16.8, 18, 19.5, 21, 22.5, 24, 25.2, 26.4
@@ -86,16 +86,16 @@
       }
     },
     "ultimate": {
-      "type": "Ultimate",
-      "name": "Astral Encore",
-      "tag": "AoE",
+      "type": "終結技",
+      "name": "星夜的安可曲",
+      "tag": "群體攻擊",
       "energy_cost": 240,
       "energy_gain": 5,
       "break_aoe": 20,
       "min_level": 1,
       "max_level": 12,
       "default_level": 10,
-      "description_template": "Deals Quantum DMG equal to {{scaling1}}% of Astra Yao's ATK to all enemies and deploys a Zone that lasts for 4 turn(s). At the start of this unit's every turn, the Zone's duration decreases by 1. While the Zone is active, DMG taken by all enemies increases by {{scaling2}}%. After an ally character uses a Basic ATK to attack enemies, Astra Yao deals 1 instance of Quantum Additional DMG equal to {{scaling3}}% of her ATK to the target hit by this Basic ATK.",
+      "description_template": "展開結界，並對敵方全體造成等同於耀嘉音{{scaling1}}%攻擊力的量子屬性傷害。結界持續4回合，自身每回合開始時結界持續回合數減1。結界持續期間，使敵方全體受到的傷害提高{{scaling2}}%，我方角色發動普通攻擊攻擊敵方後，耀嘉音對本次普通攻擊命中的目標造成1次等同於耀嘉音{{scaling3}}%攻擊力的量子屬性附加傷害。",
       "scaling": {
         "scaling1": [
             160, 176, 192, 208, 224, 240, 260, 280, 300, 320, 336, 352
@@ -109,13 +109,13 @@
       }
     },
     "talent": {
-      "type": "Talent",
-      "name": "Play the Galaxy's Message",
-      "tag": "Enhance",
+      "type": "天賦",
+      "name": "彈奏銀河的訊息",
+      "tag": "強化",
       "min_level": 1,
       "max_level": 12,
       "default_level": 10,
-      "description_template": "When an ally target attacks an enemy, Astra Yao gains 1 \"Syncopation.\" Each \"Syncopation\" increases DMG dealt by all ally targets' Basic ATK by {{scaling1}}%. This effect lasts for 3 turn(s), and its duration decreases by 1 at the start of this unit's every turn. Astra Yao can gain a maximum of 10 \"Syncopation.\"",
+      "description_template": "我方目標攻擊敵方時，耀嘉音獲得1個【切分音】，每個【切分音】使我方全體目標普通攻擊造成的傷害提高{{scaling1}}%，該效果持續3回合，自身每回合開始時持續回合數減1。最多可獲得10個【切分音】。",
       "scaling": {
         "scaling1": [
             2.5, 2.75, 3, 3.25, 3.5, 3.75, 4.0625, 4.375, 4.6875, 5, 5.25, 5.5
@@ -123,50 +123,50 @@
       },
       "variants": [
         {
-          "type": "Talent",
-          "name": "Zoned In on Zero",
-          "tag": "Enhance",
-          "description": "When Ellen is in the team:\nAfter Astra Yao uses her Ultimate, dispels Crowd Control debuffs on Ellen, then triggers \"Zoned In on Zero,\" automatically uses \"Cadenza Cascade\" 1 time, then immediately triggers Ellen's \"Saw Teeth Trimming,\" additionally granting Ellen 1 point of \"Shark's Gotta Bite.\" After this \"Saw Teeth Trimming\" attack ends, it triggers Ellen's \"Ice Sea Diving\" 1 more time.\nAfter Ellen uses her Ultimate, dispels Crowd Control debuffs on Astra Yao, then triggers \"Zoned In on Zero,\" automatically uses \"Ice Sea Diving\" 1 time, immediately triggers Astra Yao's \"Minuet Pianissimo,\" and grants Astra Yao 1 extra turn in which an Ultimate can be inserted.\nWhen Ellen is not in the team: After Astra Yao uses her Ultimate, additionally regenerates 40 Energy."
+          "type": "天賦",
+          "name": "零號連線",
+          "tag": "強化",
+          "description": "隊伍中包含艾蓮時：\n耀嘉音施放終結技後，解除艾蓮的控制類負面狀態，隨後觸發【零號連線】，自動發動1次【高歌，傾落華彩】，再立即觸發艾蓮的【利齒修剪法】，使艾蓮額外獲得1點【咬合力】。該次【利齒修剪法】的攻擊結束後，再觸發1次艾蓮的【冰海潛游式】。\n艾蓮施放終結技後，解除耀嘉音的控制類負面狀態，隨後觸發【零號連線】，自動發動1次【冰海潛游式】，再立即觸發耀嘉音的【共舞，躍動輕音】，隨後使耀嘉音獲得1個可插入施放終結技的額外回合。\n隊伍中不包含艾蓮時：耀嘉音施放終結技後額外恢復40點能量。"
         }
       ]
     },
 
     "technique": {
-      "type": "Technique",
-      "name": "An Overture in Reverie",
-      "tag": "Support",
-      "description": "After using Technique, automatically triggers Skill 1 time at the start of the next battle. This trigger does not consume Skill Points."
+      "type": "秘技",
+      "name": "遊夢序曲",
+      "tag": "輔助",
+      "description": "使用秘技後，使下一次戰鬥開始時自動觸發1次戰技，此次觸發不消耗戰技點。"
     }
   },
 
   "major_traces": {
     "2": {
-      "name": "Fantasia Scale",
-      "description": "Increases CRIT Rate by 50%. When Astra Yao's ATK exceeds 2000, for every 200 ATK above that, increases this unit's CRIT DMG by 20%, up to a max increase of 200%."
+      "name": "幻想音階",
+      "description": "暴擊率提高50%。耀嘉音的攻擊力大於2,000時，每超過200點攻擊力可使自身暴擊傷害提高20%，最多提高200%。"
     },
 
     "4": {
-      "name": "Filigree Aria",
-      "description": "When using \"Cadenza Cascade,\" additionally regenerates 10 Energy."
+      "name": "鎏金樂章",
+      "description": "施放【高歌，傾落華彩】時額外恢復10點能量。"
     },
 
     "6": {
-      "name": "Nevernight Tour",
-      "description": "When an ally target uses Basic ATK, Astra Yao additionally gains 1 \"Syncopation.\" While possessing \"Syncopation,\" DMG dealt by all ally targets increases by 40%."
+      "name": "不夜巡演",
+      "description": "我方目標發動普通攻擊時，耀嘉音額外獲得1個【切分音】，擁有【切分音】時，我方全體目標造成的傷害提高40%。"
     }
   },
 
   "stat_bonuses": [
     {
-      "stat": "ATK",
+      "stat": "攻擊強化",
       "value": "+18%"
     },
     {
-      "stat": "SPD",
+      "stat": "速度強化",
       "value": "+5"
     },
     {
-      "stat": "Quantum DMG",
+      "stat": "傷害強化•量子",
       "value": "+22.4%"
     }
   ],
@@ -174,38 +174,38 @@
   "eidolons": [
     {
       "level": 1,
-      "name": "Her Drumbeat Moves the Stars",
-      "description": "While the Zone is active, after an ally character uses an attack that deals Basic ATK DMG, they additionally deal 1 instance of True DMG equal to 24% of the total DMG of this attack to the hit target with the highest current HP. The Energy regeneration effect of the Trace \"Filigree Aria\" increases to 20."
+      "name": "用鼓點，讓群星律動",
+      "description": "結界持續期間，我方角色施放造成普通攻擊傷害的攻擊後，對命中目標中現有生命值最高的目標額外造成1次等同於本次攻擊總傷害值24%的真實傷害。行跡【鎏金樂章】的能量恢復效果提高至20點。"
     },
 
     {
       "level": 2,
-      "name": "The Sun Sets in Her Eyes",
-      "description": "The Skill increases the ATK of all allies by an amount equal to 12% of Astra Yao's ATK. Each \"Syncopation\" additionally increases all allies' CRIT DMG by 4%, up to a max increase of 40%."
+      "name": "夕陽落入她眼眸",
+      "description": "戰技使我方全體目標的攻擊力額外提高，提高數值等同於耀嘉音攻擊力的12%。每個【切分音】額外使我方全體目標暴擊傷害提高4%，最多提高40%。"
     },
 
     {
       "level": 3,
-      "name": "Shh, the Wind Has Ears",
-      "description": "Skill Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15."
+      "name": "噓～不要告訴風兒",
+      "description": "戰技等級+2，最多不超過15級；天賦等級+2，最多不超過15級。"
     },
 
     {
       "level": 4,
-      "name": "Toasted Alone on Both Sides",
-      "description": "The DMG multiplier of \"Cadenza Cascade\" increases by 60% of the original multiplier, and the DMG multiplier of the Ultimate increases by 100% of the original multiplier."
+      "name": "一人的日子兩面微糊",
+      "description": "【高歌，傾落華彩】的傷害倍率提高原倍率的60%，終結技的傷害倍率提高原倍率的100%。"
     },
 
     {
       "level": 5,
-      "name": "The Stylus Scripts Her Soul",
-      "description": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10."
+      "name": "燒錄靈魂的唱針",
+      "description": "終結技等級+2，最多不超過15級；普通攻擊等級+1，最多不超過10級。"
     },
 
     {
       "level": 6,
-      "name": "Until the Footlights Flare",
-      "description": "While the Zone is active, all ally targets' All-Type RES PEN increases by 20%. After Astra Yao uses her Ultimate, regenerates a fixed 240 Energy. This effect can be triggered again after every 4 Ultimate(s) used. At the start of combat, Astra Yao gains 10 \"Syncopation.\""
+      "name": "直到舞台亮燈",
+      "description": "結界持續期間，我方全體目標全屬性抗性穿透提高20%。耀嘉音施放終結技後固定恢復240點能量，每發動4次終結技後可再次觸發該效果。戰鬥開始時，耀嘉音獲得10個【切分音】。"
     }
   ]
 }
