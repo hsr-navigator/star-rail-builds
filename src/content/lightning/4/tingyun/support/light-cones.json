@@ -12,6 +12,18 @@
                 }
             ]
         },
+                {
+            "items": [
+                {
+                    "name": "shine-bright-like-her",
+                    "superimposition": 5
+                },
+                {
+                    "name": "ddd",
+                    "superimposition": 5
+                }
+            ]
+        },
         {
             "items": [
                 {
@@ -20,14 +32,6 @@
                 },
                 {
                     "name": "meshing-cogs",
-                    "superimposition": 5
-                }
-            ]
-        },
-        {
-            "items": [
-                {
-                    "name": "ddd",
                     "superimposition": 5
                 }
             ]

@@ -23,6 +23,14 @@
         {
             "items": [
                 {
+                    "name": "no-shifts-on-rainy-days",
+                    "superimposition": 5
+                }
+            ]
+        },
+        {
+            "items": [
+                {
                     "name": "ninja-record-sound-hunt",
                     "superimposition": 5
                 }
