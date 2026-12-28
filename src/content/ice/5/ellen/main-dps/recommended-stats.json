@@ -8,7 +8,8 @@
             "name": "spd",
             "recommended": "96",
             "note": {
-                "en": "This build does not require [[stat:spd]]."
+                "en": "This build does not require [[stat:spd]].",
+                "cht": "艾蓮不需要疊[[stat:spd]]。"
             }
         },
         {

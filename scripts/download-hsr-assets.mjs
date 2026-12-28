@@ -21,7 +21,7 @@ if (!validKinds.has(kind)) {
 const ROOT = process.cwd();
 
 const RESOURCE_ROOT =
-    'https://raw.githubusercontent.com/Mar-7th/StarRailRes/master';
+    (process.env.HSR_ASSET_SOURCE_URL ?? '').trim().replace(/\/+$/, '');
 
 const DB_ROOT =
     `${RESOURCE_ROOT}/index_new/en`;
@@ -567,7 +567,7 @@ function findSourceEntry(
 
     /*
      * If punctuation differs between our
-     * translation and StarRailRes, retry using
+     * translation and the source data, retry using
      * letters/numbers only.
      */
     if (matches.length === 0) {
@@ -801,6 +801,12 @@ async function main() {
         force,
         requested,
     } = parseArguments();
+
+    if (!RESOURCE_ROOT) {
+        throw new Error(
+            'Set HSR_ASSET_SOURCE_URL to an authorized, compatible asset source before downloading assets.',
+        );
+    }
 
     /*
      * Filter icons are a fixed set and do
