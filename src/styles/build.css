@@ -1441,6 +1441,11 @@ html[lang='ru'] .page-title {
         rgba(0, 0, 0, 0.16);
 }
 
+.info-popover-image.weapon-popover-image {
+    width: 67.8px;
+    height: 94.5px; 
+}
+
 .info-popover-image img {
     display: block;
     width: 88%;
@@ -1810,6 +1815,11 @@ html[lang='ru'] .page-title {
         height: 58px;
     }
 
+    .info-popover-image.weapon-popover-image {
+        width: 54.62px;
+        height: 76.125px; 
+    }
+
     .info-popover-card:popover-open {
         display: block;
     }
@@ -2115,6 +2125,11 @@ html[lang='ru'] .page-title {
     .info-popover-image {
         width: 52px;
         height: 52px;
+    }
+
+    .info-popover-image.weapon-popover-image {
+        width: 49px;
+        height: 68.25px; 
     }
 
     .stats-traces-column {
