@@ -1,0 +1,238 @@
+---
+import HighlightedText from './HighlightedText.astro';
+type Entry = {name: string; tag?: string; description: string};
+type Section = {id: string; title: string; after?: string; entries: [string, Entry][]};
+const {sections, after, present} = Astro.props as {sections: Section[]; after: string; present: boolean};
+const here = sections.filter(section => section.after === after);
+---
+{here.map(({id, title, entries}) => (
+    <details class="character-kit-collapse" data-custom-kit-section={id} data-kit-section={`custom_sections.${id}`} open>
+        <summary class="character-kit-collapse-summary">
+            <h3>{title}</h3><span class="character-kit-collapse-chevron" aria-hidden="true" />
+        </summary>
+        <div class="character-kit-collapse-body">
+            <div class="character-global-passive-grid">
+                {entries.map(([entryId, effect]) => (
+                    <article class="character-global-passive-card" data-kit-effect={entryId}>
+                        <div class="character-global-passive-title"><span>{effect.name}</span>{effect.tag && <small>{effect.tag}</small>}</div>
+                        <div class="character-global-passive-body"><p><HighlightedText text={effect.description} /></p></div>
+                    </article>
+                ))}
+            </div>
+        </div>
+    </details>
+))}
+<div data-kit-insertion-point={after} data-kit-anchor-present={String(present || here.length > 0)} hidden></div>
+<style>
+    .character-kit-collapse {
+        box-sizing: border-box;
+
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+
+        margin-top: 1.5rem;
+    }
+
+    .character-kit-collapse-summary {
+        position: relative;
+
+        box-sizing: border-box;
+
+        display: flex;
+        align-items: center;
+
+        width: 100%;
+        min-width: 0;
+
+        padding: 10px 44px 10px 12px;
+
+        border-radius: 8px;
+
+        background:
+            linear-gradient(
+                180deg,
+                rgba(255, 255, 255, 0.055),
+                rgba(255, 255, 255, 0.02)
+            ),
+            rgba(7, 10, 15, 0.22);
+
+        box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.09);
+
+        cursor: pointer;
+        list-style: none;
+        user-select: none;
+    }
+
+    .character-kit-collapse-summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .character-kit-collapse-summary::marker {
+        content: '';
+    }
+
+    .character-kit-collapse-summary h3 {
+        margin: 0;
+
+        color: var(--accent);
+
+        font-size: 1rem;
+        font-weight: 850;
+
+        letter-spacing: 0.035em;
+    }
+
+    .character-kit-collapse-chevron {
+        position: absolute;
+
+        top: 50%;
+        right: 16px;
+
+        box-sizing: border-box;
+
+        width: 9px;
+        height: 9px;
+
+        border-right: 2px solid var(--accent);
+        border-bottom: 2px solid var(--accent);
+
+        transform: translateY(-50%) rotate(-45deg);
+
+        transition: transform 0.18s ease;
+    }
+
+    .character-kit-collapse[open]
+        > .character-kit-collapse-summary
+        .character-kit-collapse-chevron {
+        transform: translateY(-65%) rotate(45deg);
+    }
+
+    .character-kit-collapse-body {
+        display: grid;
+
+        width: 100%;
+        min-width: 0;
+
+        gap: 1rem;
+
+        margin-top: 10px;
+    }
+
+    .character-global-passive-grid {
+        display: grid;
+
+        grid-template-columns: 1fr;
+
+        width: 100%;
+        min-width: 0;
+
+        gap: 0.5rem;
+    }
+
+    .character-global-passive-card {
+        box-sizing: border-box;
+
+        width: 100%;
+        min-width: 0;
+
+        overflow: hidden;
+
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 0.5rem;
+
+        background: rgba(255, 255, 255, 0.035);
+    }
+
+    .character-global-passive-header {
+        display: grid;
+
+        grid-template-columns:
+            82px
+            minmax(0, 1fr);
+
+        min-width: 0;
+    }
+
+    .character-global-passive-header.is-unbadged {
+        grid-template-columns: fit-content(45%) minmax(0, 1fr);
+    }
+
+    .character-global-passive-type {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        align-content: center;
+        min-width: 0;
+        overflow-wrap: anywhere;
+
+        min-height: 58px;
+
+        padding: 0.5rem;
+
+        background: color-mix(
+            in srgb,
+            var(--accent) 24%,
+            rgba(10, 12, 16, 0.72)
+        );
+
+        color: color-mix(in srgb, var(--accent) 70%, white 30%);
+
+        font-size: 0.85rem;
+        font-weight: 850;
+
+        line-height: 1.05;
+        text-align: center;
+    }
+
+    .character-global-passive-type small {
+        font-size: 0.68rem;
+        font-weight: 750;
+    }
+
+    .character-global-passive-title {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        min-width: 0;
+
+        gap: 0.2rem;
+
+        padding: 0.7rem 0.9rem;
+
+        background: rgba(255, 255, 255, 0.025);
+    }
+
+    .character-global-passive-title > span {
+        font-weight: 750;
+
+        overflow-wrap: anywhere;
+    }
+
+    .character-global-passive-title > small {
+        font-size: 0.8rem;
+
+        opacity: 0.7;
+    }
+
+    .character-global-passive-body {
+        padding: 0.8rem 0.9rem;
+
+        border-top: 1px solid rgba(255, 255, 255, 0.06);
+
+        background: rgba(0, 0, 0, 0.18);
+    }
+
+    .character-affinity-name {
+        margin: 0 0 0.35rem;
+    }
+
+    .character-global-passive-body p {
+        margin: 0;
+
+        line-height: 1.5;
+    }
+
+
+.character-global-passive-body p { white-space: pre-line; overflow-wrap: anywhere; }
+</style>

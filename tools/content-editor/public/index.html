@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Navigator · Visual editor</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header class="topbar"><a class="brand" href="/"><span class="brand-mark">✦</span><span>NAVIGATOR<small>VISUAL EDITOR</small></span></a><span class="local-badge"><i></i> LOCAL WORKSPACE</span><div class="top-actions"><span id="draft-count">No unsaved changes</span><button id="discard" class="quiet">Discard draft</button><button id="review" class="primary" disabled>Review changes <span>↗</span></button></div></header>
+<div class="workspace preview-open visual-workspace">
+<aside class="library"><div class="library-title">CONTENT LIBRARY</div><nav id="categories" aria-label="Content category"><button data-kind="character" class="active">Characters</button><button data-kind="lightCone">Light Cones</button><button data-kind="relic">Relics</button></nav><div class="library-tools"><label class="sr-only" for="library-search">Find content</label><input id="library-search" type="search" placeholder="Find an entry…"><button id="new-entry" class="add-button">＋ Add character</button></div><div id="entity-count"></div><div id="entities" class="entities"></div><div class="library-footer">Changes stay on this computer.<br>Commit and publish through Git as usual.</div></aside>
+<main id="main" aria-label="Edit selected section"><div class="inspector-header"><strong id="inspector-title">Edit fields</strong><button id="close-inspector" class="quiet" aria-label="Close fields">×</button></div><section id="welcome" class="welcome"><h1>Content editor</h1><p>Select a character, Light Cone, or relic from the sidebar, or add a new entry. You can edit its fields here and open the site preview to see your draft.</p><p>When you’re ready, review the changes and save them to your local files. Publishing still uses your usual Git workflow.</p><code id="repo-location"></code></section>
+<section id="editor" hidden><div class="entry-heading"><div><div id="entry-kind" class="eyebrow"></div><h1 id="entry-name"></h1><p id="entry-id"></p></div><div class="entry-heading-actions"><button id="add-build" class="secondary">＋ Add build</button><button id="add-translation" class="secondary">＋ Translation</button></div></div>
+<div class="editor-layout"><aside class="document-sidebar"><div class="section-label">DOCUMENTS</div><label class="document-select-label">Document<select id="document-select"></select></label></aside><div class="document-panel"><div class="document-heading"><div><h2 id="doc-title"></h2><code id="doc-path"></code></div><button id="raw-toggle" class="quiet">JSON view</button></div><div id="doc-help" class="callout"></div><div id="field-scope" hidden></div><div id="form-root"></div><div id="raw-panel" hidden><p>Advanced JSON editing preserves fields that are not shown in the guided templates.</p><textarea id="raw-json" spellcheck="false" aria-label="Document JSON"></textarea><button id="apply-json" class="secondary">Apply JSON to draft</button><label class="file-label">Import JSON <input id="import-json" type="file" accept=".json,application/json"></label></div><details class="preview"><summary>Text outline <span>For the actual layout, open Live site preview.</span></summary><div id="content-preview"></div></details></div></div></section>
+</main>
+<aside id="live-preview" class="live-preview" aria-label="Live site preview">
+    <div class="preview-header"><h2 id="preview-entry-title">Site editor</h2></div>
+    <div class="visual-actions"><button id="edit-page-settings">Page settings</button><button id="edit-hidden-sections">Hidden sections</button><button id="edit-documents">Documents & translations</button></div>
+    <div class="preview-controls">
+        <label>Language<select id="preview-language"></select></label>
+        <label>Viewport<select id="preview-viewport"><option value="1200">Desktop</option><option value="768">Tablet</option><option value="390">Phone</option></select></label>
+        <button id="refresh-preview" class="secondary">Refresh</button>
+    </div>
+    <label class="preview-auto"><input id="preview-auto" type="checkbox" checked> Refresh as I edit</label>
+    <p class="preview-disclaimer">Draft preview uses a temporary copy, including unsaved edits. Nothing is saved or published.</p>
+    <p id="preview-status" role="status">Choose an entry and start the preview.</p>
+    <div id="preview-frame-wrap"><div id="visual-welcome"><h1>Site editor</h1><p>Select a character, Light Cone, or relic in the sidebar. Use the controls on its preview to edit a section or add one at a major section boundary.</p><p>Your changes stay in a draft until you review and save them.</p></div><iframe id="site-preview-frame" title="Live Star Rail Builds draft preview" hidden></iframe></div>
+</aside>
+</div>
+<dialog id="section-dialog"><form id="section-form">
+<h2>Add section</h2><p>This creates a named section in the base kit. Its heading and entries can be translated in the unit’s kit translation.</p>
+<label>Heading<input id="section-title" required></label>
+<label>Section ID<input id="section-id" required pattern="[a-z0-9]+(-[a-z0-9]+)*"></label>
+<label>Display after<select id="section-after"></select></label>
+<div class="dialog-actions"><button type="button" data-close="section-dialog">Cancel</button><button type="submit" class="primary">Add section</button></div>
+</form></dialog>
+<div id="status" role="status" aria-live="polite"></div>
+<dialog id="wizard"><form id="wizard-form"><h2 id="wizard-title">Add character</h2><label>Name<input id="new-name" required autocomplete="off"></label><label>Stable ID<input id="new-id" required pattern="[a-z0-9]+(-[a-z0-9]+)*" placeholder="example-character"><small>Used in filenames and links. Keep this unchanged after creation.</small></label><label id="new-type-label">Element<select id="new-type"></select></label><label id="new-path-label">Path<select id="new-path"></select></label><label>Rarity<select id="new-rarity"><option value="5">5★</option><option value="4">4★</option></select></label><label>Release version<input id="new-version" placeholder="e.g. 4.8"></label><div class="dialog-actions"><button type="button" data-close="wizard" class="quiet">Cancel</button><button class="primary" type="submit">Create draft</button></div></form></dialog>
+<dialog id="review-dialog"><h2>Review local changes</h2><p>Saving writes these files to your local checkout and creates a backup. It does not commit, push, or deploy.</p><div id="review-files"></div><details><summary>Validation report</summary><pre id="validation-report"></pre></details><div class="dialog-actions"><button data-close="review-dialog" class="quiet">Back to editing</button><button id="save" class="primary">Save to local files</button></div></dialog>
+<datalist id="known-characters"></datalist><datalist id="known-lightCone"></datalist><datalist id="known-relic"></datalist><datalist id="known-stats"></datalist><datalist id="known-abilities"></datalist><datalist id="known-sources"></datalist><datalist id="known-tags"></datalist>
+<script type="module" src="/app.js"></script>
+</body></html>

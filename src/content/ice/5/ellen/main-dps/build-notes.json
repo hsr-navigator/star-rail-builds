@@ -13,11 +13,11 @@
         },
         "investment_priority": {
             "priority": {
-                "en": "E1 > S1",
+                "en": "E2 > E1 > S1",
                 "cht": "星魂1 > 光錐疊影1"
             },
             "details": {
-                "en": "- ",
+                "en": "- E2 makes her Summon, Sharkboo, use their Follow-Up ATK immediately after Ellen uses her Enhanced Basic ATK. Sharkboo also gains an additional stack of \"Shark's Gotta Bite\" for Ellen's Enhanced Basic ATK when they attack, Ellen also gains 40% CRIT DMG on her next Enhanced Basic ATK after Sharkboo attacks.\n- E1 makes it so she gains 4 stacks of \"Shark's Gotta Bite\" for her Enhanced Basic ATK at the start of her turn. Also if her Enhanced Basic ATK consumes 6 stacks of \"Shark's Gotta Bite\", she gets action advanced by 25%. Her Enhanced Basic ATK also gains extra Ice RES PEN.\n- S1 [[light-cone:no-shifts-on-rainy-days]] gives Ellen CRIT DMG%, ATK% and Energy Regeneration Rate, it additionally also gives DEF Ignore to her Basic ATKs and Ultimates.",
                 "cht": "- 星魂1除了讓艾蓮不再需要考慮是否決定用戰技或強化普攻，在攻擊頻率和傷害都有不小的提升。光錐則主要是下位替代也不少，自然不是最優先考慮。"
             }
         }

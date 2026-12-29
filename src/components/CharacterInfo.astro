@@ -6,6 +6,7 @@ import {
     type CharacterData,
 } from '../utils/character-data';
 import HighlightedText from './HighlightedText.astro';
+import CharacterCustomSections from './CharacterCustomSections.astro';
 import { t } from '../utils/i18n';
 
 const { character, locale } = Astro.props as {
@@ -166,9 +167,17 @@ type SelectableCharacterAbility = CharacterAbility & {
     variants?: SelectableAbilityVariant[];
 };
 
+const hiddenKitSections = character.hidden_kit_sections ?? [];
+const kitHidden = (section: string) => hiddenKitSections.some(
+    hidden => section === hidden || section.startsWith(hidden + '.'),
+);
+const visibleEffects = <T,>(section: string, entries: Record<string, T> = {}) =>
+    Object.entries(entries).filter(([id]) => !kitHidden(section + '.' + id));
+
 const abilityOrder = ['basic', 'skill', 'ultimate', 'talent', 'technique'];
 
-const normalAbilities = abilityOrder
+const normalAbilities = [...abilityOrder, ...Object.keys(character.abilities ?? {}).filter(id => !abilityOrder.includes(id))]
+    .filter(id => !kitHidden('abilities.' + id))
     .map((id) => {
         const ability = character.abilities?.[id];
 
@@ -190,43 +199,42 @@ const normalAbilities = abilityOrder
         } => item !== null,
     );
 
-const memospriteAbilities = Object.entries(
-    character.memosprite?.skills ?? {},
-).map(([id, ability]) => ({
+const memospriteAbilities = visibleEffects('memosprite.skills', character.memosprite?.skills).map(([id, ability]) => ({
     id: `memosprite:${id}`,
     ability,
 }));
 
-const elationAbilities = Object.entries(character.elation?.skills ?? {}).map(
+const elationAbilities = visibleEffects('elation.skills', character.elation?.skills).map(
     ([id, ability]) => ({
         id: `elation:${id}`,
         ability,
     }),
 );
-const hiddenKitSections = character.hidden_kit_sections ?? [];
 const effectGroups = [
     {
+        key: 'global_passives',
         labels: [ui('Global'), ui('Passive')],
-        entries: Object.entries(character.global_passives ?? {}),
+        entries: visibleEffects('global_passives', character.global_passives),
     },
     {
+        key: 'aha_buffs',
         labels: null,
         entries:
             character.path.toLowerCase() === 'elation' &&
-            !hiddenKitSections.includes('aha_buffs')
-                ? Object.entries(character.aha_buffs ?? {})
+            !kitHidden('aha_buffs')
+                ? visibleEffects('aha_buffs', character.aha_buffs)
                 : [],
     },
 ].filter(({ entries }) => entries.length > 0);
-const affinitiveEidolon = hiddenKitSections.includes('affinitive_eidolon')
+const affinitiveEidolon = kitHidden('affinitive_eidolon')
     ? undefined
     : character.affinitive_eidolon;
 const abilitySections = [
-    {
+    ...(normalAbilities.length ? [{
         id: 'normal',
         title: ui('Abilities'),
         abilities: normalAbilities,
-    },
+    }] : []),
 
     ...(character.memosprite && memospriteAbilities.length > 0
         ? [
@@ -249,13 +257,18 @@ const abilitySections = [
         : []),
 ];
 
-const majorTraces = Object.entries(character.major_traces ?? {}).sort(
+const majorTraces = visibleEffects('major_traces', character.major_traces).sort(
     ([a], [b]) => Number(a) - Number(b),
 );
 
-const eidolons = [...(character.eidolons ?? [])].sort(
+const eidolons = [...(character.eidolons ?? [])].filter(item => !kitHidden('eidolons.' + item.level)).sort(
     (a, b) => a.level - b.level,
 );
+
+const statBonuses = kitHidden('stat_bonuses') ? [] : character.stat_bonuses ?? [];
+const customSections = visibleEffects('custom_sections', character.custom_sections)
+    .map(([id, section]) => ({ id, title: section.title, after: ['level_80_stats','abilities','global_passives','major_traces','affinitive_eidolon','eidolons'].includes(section.after ?? '') ? section.after : 'global_passives', entries: visibleEffects('custom_sections.' + id + '.entries', section.entries) }))
+    .filter(section => section.entries.length > 0);
 
 type LevelledAbility = {
     min_level?: number;
@@ -372,8 +385,8 @@ const renderVariantDescription = (
         <!-- ========================= -->
 
         {
-            character.level_80_stats && (
-                <section class="character-info-section">
+            character.level_80_stats && !kitHidden('level_80_stats') && (
+                <section class="character-info-section" data-kit-section="level_80_stats">
                     <h3>{ui('Level 80 Stats')}</h3>
 
                     <div class="character-stat-grid">
@@ -416,11 +429,14 @@ const renderVariantDescription = (
             )
         }
 
+        <CharacterCustomSections sections={customSections} after="level_80_stats" present={Boolean(character.level_80_stats && !kitHidden('level_80_stats'))} />
+
         <!-- ========================= -->
         <!-- Collapsible Kit Sections  -->
         <!-- ========================= -->
 
-        <details class="character-kit-collapse" open>
+        {abilitySections.length > 0 && (
+        <details class="character-kit-collapse" data-kit-section="abilities" open>
             <summary class="character-kit-collapse-summary">
                 <h3>{ui('Abilities')}</h3>
 
@@ -868,9 +884,13 @@ const renderVariantDescription = (
             </div>
         </details>
 
+        )}
+
+        <CharacterCustomSections sections={customSections} after="abilities" present={abilitySections.length > 0} />
+
         {
             effectGroups.length > 0 && (
-                <details class="character-kit-collapse" open>
+                <details class="character-kit-collapse" data-kit-section="global_passives" open>
                     <summary class="character-kit-collapse-summary">
                         <h3>{ui('Global Passives')}</h3>
                         <span
@@ -880,13 +900,14 @@ const renderVariantDescription = (
                     </summary>
 
                     <div class="character-kit-collapse-body">
-                        {effectGroups.map(({ labels, entries }) => (
+                        {effectGroups.map(({ key, labels, entries }) => (
                             <section class="character-info-section">
                                 <div class="character-global-passive-grid">
                                     {entries.map(([id, passive]) => (
                                         <article
                                             class="character-global-passive-card"
                                             data-kit-effect={id}
+                                            data-kit-entry={`${key}.${id}`}
                                         >
                                             <div
                                                 class:list={[
@@ -942,7 +963,10 @@ const renderVariantDescription = (
             )
         }
 
-        <details class="character-kit-collapse" open>
+        <CharacterCustomSections sections={customSections} after="global_passives" present={effectGroups.length > 0} />
+
+        {(majorTraces.length > 0 || statBonuses.length > 0) && (
+        <details class="character-kit-collapse" data-kit-section="major_traces" open>
             <summary class="character-kit-collapse-summary">
                 <h3>{ui('Ascension Traces')}</h3>
 
@@ -951,7 +975,7 @@ const renderVariantDescription = (
             </summary>
 
             <div class="character-kit-collapse-body">
-                <section class="character-info-section">
+                {majorTraces.length > 0 && (<section class="character-info-section">
                     <h3>{ui('Major Traces')}</h3>
 
                     <div
@@ -982,18 +1006,18 @@ const renderVariantDescription = (
                             ))
                         }
                     </div>
-                </section>
+                </section>)}
 
                 <!-- ========================= -->
                 <!-- Stat Bonuses              -->
                 <!-- ========================= -->
 
-                <section class="character-info-section">
+                {statBonuses.length > 0 && (<section class="character-info-section" data-kit-section="stat_bonuses">
                     <h3>{ui('Stat Bonuses')}</h3>
 
                     <div class="character-stat-grid">
                         {
-                            character.stat_bonuses.map((bonus) => (
+                            statBonuses.map((bonus) => (
                                 <span>
                                     {bonus.stat}
 
@@ -1002,13 +1026,17 @@ const renderVariantDescription = (
                             ))
                         }
                     </div>
-                </section>
+                </section>)}
             </div>
         </details>
 
+        )}
+
+        <CharacterCustomSections sections={customSections} after="major_traces" present={majorTraces.length > 0 || statBonuses.length > 0} />
+
         {
             affinitiveEidolon && (
-                <details class="character-kit-collapse" open>
+                <details class="character-kit-collapse" data-kit-section="affinitive_eidolon" open>
                     <summary class="character-kit-collapse-summary">
                         <h3>{ui('Affinitive Eidolon')}</h3>
                         <span
@@ -1041,7 +1069,10 @@ const renderVariantDescription = (
             )
         }
 
-        <details class="character-kit-collapse" open>
+        <CharacterCustomSections sections={customSections} after="affinitive_eidolon" present={Boolean(affinitiveEidolon)} />
+
+        {eidolons.length > 0 && (
+        <details class="character-kit-collapse" data-kit-section="eidolons" open>
             <summary class="character-kit-collapse-summary">
                 <h3>{ui('Eidolons')}</h3>
 
@@ -1077,6 +1108,8 @@ const renderVariantDescription = (
                 </section>
             </div>
         </details>
+        )}
+        <CharacterCustomSections sections={customSections} after="eidolons" present={eidolons.length > 0} />
     </div>
 </details>
 
