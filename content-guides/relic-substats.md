@@ -36,8 +36,8 @@ src/content/<type>/<rarity>/<character>/<build>/relic-substats.json
 
 ## Fields
 
-- `substats_priority`: Ordered list of substats.
-- `notes`: Optional top-level section notes
+- `substats_priority`: Ordered list of substats displayed in priority order.
+- `notes`: Optional top-level section notes.
 - Each item may be either:
   - a stat ID string, such as `"cr"` or `"atk%"`
   - an object with `name` and optional `note`
@@ -45,7 +45,7 @@ src/content/<type>/<rarity>/<character>/<build>/relic-substats.json
     rank and later stats render with `≈`
 - `name`: Stat ID from `src/i18n/<lang>/stats.json`. Object names can also use
   inline translation tokens when a row needs custom text, such as
-  `"[[stat:cr/cd]] / [[stat:hp%]]"`.
+  `"[[stat:cr/cd]] / [[stat:hp%]]"` or `"[[stat:cr]] / [[stat:cd]]"`.
 - `items`: List of stat strings or stat objects for same-rank alternatives.
 - `note`: Optional localized editorial note. Adds a `ⓘ` marker beside the
   substat and renders in the `Substats` part of the relic notes section.
@@ -59,7 +59,7 @@ src/content/<type>/<rarity>/<character>/<build>/relic-substats.json
   substat in the substat priority list.
 - Notes support Markdown and inline translation tokens.
 
-Example with the same note translated in different languages:
+### Translated Note Example
 
 ```json
 {
@@ -71,7 +71,7 @@ Example with the same note translated in different languages:
 }
 ```
 
-Example with a custom object name using inline translation tokens:
+### Custom Object Name Example
 
 ```json
 {
@@ -83,6 +83,14 @@ This renders as:
 
 ```txt
 CRIT Rate / CRIT DMG / HP%
+```
+
+Another example:
+
+```json
+{
+  "name": "[[stat:cr]] / [[stat:cd]]"
+}
 ```
 
 ## Alternative Groups
@@ -117,4 +125,43 @@ This renders as:
 2. CRIT DMG
 3. ATK%
 ≈ SPD
+```
+
+Another example:
+
+```json
+{
+  "substats_priority": [
+    "spd",
+    {
+      "items": [
+        "ehr",
+        "effect-res"
+      ]
+    },
+    "hp%"
+  ]
+}
+```
+
+renders conceptually as:
+
+```text
+1. SPD
+2. Effect Hit Rate
+≈ Effect RES
+3. HP%
+```
+
+## Copy-Paste Template
+
+```json
+{
+  "substats_priority": [
+    "cr",
+    "cd",
+    "spd",
+    "atk%"
+  ]
+}
 ```

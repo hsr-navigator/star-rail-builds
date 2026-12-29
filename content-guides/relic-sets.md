@@ -1,6 +1,7 @@
 # relic-sets.json
 
-`relic-sets.json` defines ranked artifact set recommendations for one build.
+`relic-sets.json` defines ranked relic set recommendations for one build,
+including both Cavern Relics and Planar Ornaments.
 
 ```txt
 src/content/<type>/<rarity>/<character>/<build>/relic-sets.json
@@ -38,18 +39,18 @@ src/content/<type>/<rarity>/<character>/<build>/relic-sets.json
     }
   ],
   "planar_ornaments": [
+    {
+      "groups": [
         {
-            "groups": [
-                {
-                    "items": [
-                        {
-                            "name": "sprightly-vonwacq",
-                            "pieces": 2
-                        }
-                    ]
-                }
-            ]
+          "items": [
+            {
+              "name": "sprightly-vonwacq",
+              "pieces": 2
+            }
+          ]
         }
+      ]
+    }
   ],
   "conditional": [
     {
@@ -74,8 +75,8 @@ src/content/<type>/<rarity>/<character>/<build>/relic-sets.json
 
 ## Fields
 
-- `relic_sets`: Ordered ranking entries. The array order controls the
-  displayed ranking number.
+- `relic_sets`: Ordered Cavern Relic ranking entries. The array order controls
+  the displayed ranking number (each object is another ranking position).
   - `relic_sets[].groups`: Rendered lines for that ranking entry.
     - The first group renders on the numbered line.
     - Later groups render as approximate alternatives below the numbered line.
@@ -86,30 +87,35 @@ src/content/<type>/<rarity>/<character>/<build>/relic-sets.json
       - `relic_sets[].groups[].items[].name`: Relic set ID or alias from
         `src/i18n/<lang>/relic-sets.json`, or a stat pseudo-set ID from
         `src/i18n/<lang>/stats.json`, such as `atk-set` or `2pc-speed`.
-      - `relic_sets[].groups[].items[].pieces`: Number of set pieces,
-        usually `2` or `4`.
-      - `relic_sets[].groups[].items[].note`: Optional localized editorial
-        note. Adds a `ⓘ` marker beside the item and renders in the relic
-        notes section.
-    - `relic_sets[].groups[].choices`: Optional array of choose-one item
-      pools. Use this for 2p/2p combinations where the player should choose one
-      item from each pool, such as one DMG set and one ATK/SPD set.
-      If the group also has `items`, those items are fixed and the choice pools
-      render after them on the same line.
-      - `relic_sets[].groups[].choices[].items`: Artifact set items shown in
+      - `relic_sets[].groups[].items[].pieces`: Number of set pieces, usually
+        `2` or `4`.
+      - `relic_sets[].groups[].items[].note`: Optional localized editorial note.
+        Adds a `ⓘ` marker beside the item and renders in the relic notes
+        section.
+    - `relic_sets[].groups[].choices`: Optional array of choose-one item pools.
+      Use this for 2p/2p combinations where the player should choose one item
+      from each pool, such as one DMG set and one ATK/SPD set. If the group also
+      has `items`, those items are fixed and the choice pools render after them
+      on the same line.
+      - `relic_sets[].groups[].choices[].items`: relic set items shown in
         that choose-one pool.
       - Choice items use the same `name`, `pieces`, and `note` fields as normal
         group items.
+- `planar_ornaments`: Ordered Planar Ornament ranking entries (same structure
+  as `relic_sets`).
 - `conditional`: Optional unranked relic set groups shown below the ranking
   under `Conditional (See Notes):`.
   - `conditional[].choose`: Optional boolean. Works the same way as
     `relic_sets[].groups[].choose`.
   - `conditional[].items`: Relic set items shown in this conditional group.
-    - `conditional[].items[].name`: Relic set ID, relic set alias, or
-      stat pseudo-set ID.
+    - `conditional[].items[].name`: Relic set ID, relic set alias, or stat
+      pseudo-set ID.
     - `conditional[].items[].pieces`: Number of set pieces, usually `2` or `4`.
     - `conditional[].items[].note`: Optional localized editorial note.
-- `notes`: Optional top-level section notes
+- `notes`: Optional top-level section notes.
+
+Use the more complex choice structures only when the recommendation actually
+needs them.
 
 ## Group Rules
 
@@ -132,7 +138,49 @@ Use one group for a simple ranked set.
 This renders as:
 
 ```txt
-1 Eagle of Twilight Line (4)
+1. Eagle of Twilight Line (4)
+```
+
+### Multiple Ranking Positions
+
+Each object in `relic_sets` or `planar_ornaments` is another ranking position:
+
+```json
+{
+  "relic_sets": [
+    {
+      "groups": [
+        {
+          "items": [{ "name": "best-set", "pieces": 4 }]
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "items": [{ "name": "second-best-set", "pieces": 4 }]
+        }
+      ]
+    }
+  ]
+}
+```
+
+### Normal 2-Pc + 2-Pc Combination
+
+For one exact 2-Pc + 2-Pc combination:
+
+```json
+{
+  "groups": [
+    {
+      "items": [
+        { "name": "set-a", "pieces": 2 },
+        { "name": "set-b", "pieces": 2 }
+      ]
+    }
+  ]
+}
 ```
 
 ### Alternative Entry
@@ -179,7 +227,7 @@ approximate alternatives, then a `Choose Two` label.
       "items": [
         { "name": "messenger-traversing-hackerspace", "pieces": 2 },
         { "name": "sacerdos-relived-ordeal", "pieces": 2 },
-        { "name": "warrior-goddess-of-sun-and-thunder", "pieces": 2 },
+        { "name": "warrior-goddess-of-sun-and-thunder", "pieces": 2 }
       ]
     }
   ]
@@ -237,8 +285,8 @@ This renders as:
 
 ### Fixed Entry With Choose-One Pool
 
-Use both `items` and `choices` when part of a 2pc/2pc recommendation is fixed and
-the remaining 2-piece set should be chosen from a pool.
+Use both `items` and `choices` when part of a 2pc/2pc recommendation is fixed
+and the remaining 2-piece set should be chosen from a pool.
 
 ```json
 {
@@ -264,8 +312,8 @@ This renders as:
 2. Sacerdos Relived Ordeal (2) and Sacerdos Relived Ordeal (2) / Warrior Goddess of Sun and Thunder (2) [Choose One]
 ```
 
-Do not put `items` or `choose` directly on a `relic_sets[]` entry.
-They must be inside `relic_sets[].groups[]`.
+Do not put `items` or `choose` directly on a `relic_sets[]` entry. They must be
+inside `relic_sets[].groups[]`.
 
 ## Conditional Sets
 
@@ -293,13 +341,14 @@ group objects directly and do not use a `groups` wrapper:
 
 ## Notes
 
+- Relic set rarity and set effects live in `src/data/relics/relic_sets.json`.
+  Build `relic-sets.json` files should list relic set IDs, rankings, and notes
+  only.
 - Notes support Markdown and inline translation tokens.
 - Adding `note` to an item automatically adds a `ⓘ` marker next to that item in
   the relic set list.
-- The same `note` also automatically creates a matching note entry under
-  `Regarding Relic Choices:`.
 - Relic set names are translated before rendering.
-- Relic set names first look in `relic-sets.json`. If no artifact set
+- Relic set names first look in `relic-sets.json`. If no relic set
   translation exists, the site looks in `stats.json` so pseudo-set labels like
   `atk-set` can be used.
 - Relic set aliases from `src/data/translation-aliases.json` can be used in
@@ -311,7 +360,7 @@ group objects directly and do not use a `groups` wrapper:
   fixed `items`, each pool renders on its own line. With fixed `items`, the
   fixed item list and choice pool render together on one line.
 
-Example with the same note translated in different languages:
+### Translated Note Example
 
 ```json
 {
@@ -321,5 +370,40 @@ Example with the same note translated in different languages:
     "en": "Use if the wearer is able to Ultimate frequently.",
     "fr": "This note is definitely in French and is translated well."
   }
+}
+```
+
+## Copy-Paste Template
+
+```json
+{
+  "relic_sets": [
+    {
+      "groups": [
+        {
+          "items": [
+            {
+              "name": "cavern-relic-id",
+              "pieces": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "planar_ornaments": [
+    {
+      "groups": [
+        {
+          "items": [
+            {
+              "name": "planar-ornament-id",
+              "pieces": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ```

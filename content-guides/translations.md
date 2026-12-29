@@ -65,48 +65,6 @@ src/i18n/fr/light-cones.json
 
 If a translation is missing, the site falls back to English.
 
-## Enabling a Language
-
-Having a translation folder does not automatically make the language selectable.
-
-Languages are registered in:
-
-```text
-src/utils/languages.ts
-```
-
-To enable a languange, uncomment it.
-
-To enable French, for example:
-
-```ts
-export const languages = [
-    { code: 'en', name: 'English' },
-    { code: 'fr', name: 'Français' },
-] as const;
-```
-
-Only enable a language once its dictionaries are ready enough to use.
-
-## Adding a Completely New Language
-
-For a language that does not already exist:
-
-1. Create a new folder under `src/i18n/`.
-2. Copy the dictionary file structure from `src/i18n/en/`.
-3. Translate the values while keeping all IDs unchanged.
-4. Add the language to `src/utils/languages.ts`.
-
-Example:
-
-```text
-src/i18n/ja/
-```
-
-Then register it:
-
-```ts
-{ code: 'ja', name: '日本語' },
 ```
 
 ## Important Rules
