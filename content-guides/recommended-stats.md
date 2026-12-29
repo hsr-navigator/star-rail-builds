@@ -9,7 +9,9 @@ Recommended Stats appear in the same recommendation row as:
 - Relic Stats
 - Recommended Stats
 
-The system supports both **Baseline** and **Recommended** values. Either value can be omitted if a character only needs one meaningful target.
+This section is for **final character stat targets**, not Relic main-stat
+choices. The system supports both **Baseline** and **Recommended** values.
+Either value can be omitted if a character only needs one meaningful target.
 
 ---
 
@@ -57,6 +59,7 @@ Each entry supports:
 | `name` | Yes | The stat ID to display |
 | `baseline` | No | Minimum or baseline target |
 | `recommended` | No | Preferred target |
+| `note` | No | Optional localized editorial note (`en` required); adds a clickable `ⓘ` marker |
 
 At least one of `baseline` or `recommended` should be present.
 
@@ -104,6 +107,19 @@ DEF                —            1000+
 
 If a field is omitted, the site displays `—`.
 
+### Item Note Example
+
+```json
+{
+  "name": "spd",
+  "baseline": "134",
+  "recommended": "160+",
+  "note": {
+    "en": "160+ SPD is preferred for faster rotations, while 134 SPD is a reasonable baseline."
+  }
+}
+```
+
 ---
 
 ## 4. Stat IDs
@@ -139,7 +155,8 @@ ATK
 DEF
 ```
 
-Do **not** use the normal Relic flat-stat IDs for final character totals if they are translated as:
+Do **not** use the normal Relic flat-stat IDs for final character totals if they
+are translated as:
 
 ```text
 hp  -> Flat HP
@@ -169,7 +186,8 @@ Example:
 }
 ```
 
-Keep existing Relic stat IDs unchanged unless you intentionally want to change their display everywhere.
+Keep existing Relic stat IDs unchanged unless you intentionally want to change
+their display everywhere.
 
 ---
 
@@ -287,12 +305,13 @@ This acts as the character-level default.
 A build can then provide its own:
 
 ```text
-src/content/quantum/5/silver-wolf/support/recommended-stats.json
+src/content/<type>/<rarity>/<character>/support/recommended-stats.json
 ```
 
 to override the default for that build.
 
-This follows the same build fallback behavior used by the rest of the character build system.
+This follows the same build fallback behavior used by the rest of the character
+build system.
 
 ---
 
@@ -407,7 +426,18 @@ Bad:
 }
 ```
 
-Put explanations like that in the character's build notes instead.
+Better — put explanations in `note` or the build notes instead:
+
+```json
+{
+  "name": "spd",
+  "baseline": "134",
+  "recommended": "160+",
+  "note": {
+    "en": "Use 134 as the baseline if reaching 160 would sacrifice too many important stats."
+  }
+}
+```
 
 ---
 
@@ -450,7 +480,7 @@ Example:
 
 ---
 
-## 13. Validation
+## 13. Validation & Common Mistakes
 
 The content validator should check:
 
@@ -459,6 +489,14 @@ The content validator should check:
 - the stat ID exists
 - every entry has at least `baseline` or `recommended`
 - values are strings or numbers
+
+Avoid empty recommended stat entries:
+
+```json
+{
+  "name": "spd"
+}
+```
 
 After adding or editing Recommended Stats, run:
 
@@ -475,7 +513,8 @@ If a stat ID is misspelled, such as:
 }
 ```
 
-the validator should report it instead of allowing invalid content into the deployed site.
+the validator should report it instead of allowing invalid content into the
+deployed site.
 
 ---
 
@@ -487,7 +526,10 @@ the validator should report it instead of allowing invalid content into the depl
     {
       "name": "spd",
       "baseline": "134",
-      "recommended": "160+"
+      "recommended": "160+",
+      "note": {
+        "en": "160+ SPD is the preferred target when the build can reach it without sacrificing key utility stats."
+      }
     },
     {
       "name": "ehr",
@@ -565,4 +607,28 @@ Recommended template:
 }
 ```
 
-Remove any empty fields before committing the file.
+Alternate DPS template:
+
+```json
+{
+  "stats": [
+    {
+      "name": "spd",
+      "baseline": "",
+      "recommended": ""
+    },
+    {
+      "name": "cr",
+      "baseline": "",
+      "recommended": ""
+    },
+    {
+      "name": "cd",
+      "baseline": "",
+      "recommended": ""
+    }
+  ]
+}
+```
+
+Remove any empty fields or unneeded entries before committing the file.

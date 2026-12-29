@@ -1,6 +1,6 @@
 # traces.json
 
-`talents.json` defines talent priority groups for one build.
+`traces.json` defines trace leveling priority groups for one build.
 
 ```txt
 src/content/<type>/<rarity>/<character>/<build>/traces.json
@@ -17,11 +17,11 @@ src/content/<type>/<rarity>/<character>/<build>/traces.json
   ],
   "traces": [
     {
-        "items": [
-            {
-                "name": "basic"
-            }
-        ]
+      "items": [
+        {
+          "name": "basic"
+        }
+      ]
     },
     {
       "approx": true,
@@ -43,38 +43,37 @@ src/content/<type>/<rarity>/<character>/<build>/traces.json
 
 ## Fields
 
-- `traces`: Ordered priority groups.
-- `notes`: Optional section-level notes
+- `traces`: Ordered priority groups. (Use `"traces"`, not old `"talents"`.)
+- `notes`: Optional section-level notes.
 - `traces[].items`: Traces in the same priority position. Multiple items
   render on one line with `=`.
 - `traces[].approx`: Optional boolean. Use `true` when multiple traces are
   close alternatives instead of exactly equal. Later items render below the
   numbered line with `≈`.
-- `traces[].name`: Trace ID from `src/i18n/<lang>/traces.json`.
-  Current IDs are `ba`, `skill`, `ultimate`, and `talent`.
+- `traces[].name` / `items[].name`: Trace ID. Standard IDs are `basic` (note:
+  older docs also mention `ba` from `src/i18n/<lang>/traces.json`), `skill`,
+  `ultimate`, and `talent`.
 - `items[].note`: Optional localized editorial note. Adds a `ⓘ` marker beside
   the trace and renders in the trace notes section.
 
 ## Notes
 
-- Use trace IDs instead of display names when possible.
-- Existing display strings such as `"Basic ATK"` still work, but they are
-  not translated.
-- Adding `note` to a talent automatically adds a `ⓘ` marker next to that trace
+- Use trace IDs instead of display names whenever possible.
+- Existing display strings such as `"Basic ATK"` still work, but they are not
+  translated.
+- Adding `note` to a trace automatically adds a `ⓘ` marker next to that trace
   in the trace priority list.
-- The same `note` also automatically creates a matching note entry under
-  `Regarding Trace Choices:`.
 - Notes support Markdown and inline translation tokens such as
   `[[ability:skill]]`.
 
 ## Equal Priority
 
-Use multiple items in the same priority group when talents should be leveled
+Use multiple items in the same priority group when traces should be leveled
 equally:
 
 ```json
 {
-  "talents": [
+  "traces": [
     {
       "items": [
         {
@@ -99,13 +98,17 @@ This renders as:
 1. Burst = Skill*
 ```
 
+*(Note: some legacy examples used `"talents"` as the top-level key and
+`talents.json` as the filename; for current HSR build content, always use
+`traces.json` with `"traces": []`.)*
+
 ## Approximate Priority
 
-Use `approx: true` when later talents should render as approximate alternatives:
+Use `approx: true` when later traces should render as approximate alternatives:
 
 ```json
 {
-  "talents": [
+  "traces": [
     {
       "approx": true,
       "items": [
@@ -137,5 +140,18 @@ This renders as:
     "en": "Level [[ability:skill]] first if most of the build's damage comes from it.",
     "fr": "Montez l'[[ability:skill]] en premier si la majorite des degats du build viennent de lui."
   }
+}
+```
+
+## Copy-Paste Template
+
+```json
+{
+  "traces": [
+    { "items": [{ "name": "skill" }] },
+    { "items": [{ "name": "ultimate" }] },
+    { "items": [{ "name": "talent" }] },
+    { "items": [{ "name": "basic" }] }
+  ]
 }
 ```

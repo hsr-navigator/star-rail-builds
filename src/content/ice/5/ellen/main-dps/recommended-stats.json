@@ -1,0 +1,24 @@
+{
+    "stats": [
+        {
+            "name": "atk",
+            "recommended": "2500+"
+        },
+        {
+            "name": "spd",
+            "recommended": "96",
+            "note": {
+                "en": "This build does not require [[stat:spd]].",
+                "cht": "艾蓮不需要疊[[stat:spd]]。"
+            }
+        },
+        {
+            "name": "cr",
+            "recommended": "100%"
+        },
+        {
+            "name": "cd",
+            "recommended": "150%"
+        }
+    ]
+}

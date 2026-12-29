@@ -19,11 +19,23 @@
         {
             "items": [
                 {
+                    "name": "shine-bright-like-her",
+                    "superimposition": 1
+                },
+                {
+                    "name": "ddd",
+                    "superimposition": 5
+                }
+            ]
+        },
+        {
+            "items": [
+                {
                     "name": "the-forever-victual",
                     "superimposition": 5
                 },
                 {
-                    "name": "ddd",
+                    "name": "ftj",
                     "superimposition": 5
                 }
             ]

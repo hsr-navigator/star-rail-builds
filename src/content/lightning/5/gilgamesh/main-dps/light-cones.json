@@ -31,6 +31,14 @@
         {
             "items": [
                 {
+                    "name": "no-shifts-on-rainy-days",
+                    "superimposition": 1
+                }
+            ]
+        },
+        {
+            "items": [
+                {
                     "name": "a-trail-of-bygone-blood",
                     "superimposition": 5
                 }

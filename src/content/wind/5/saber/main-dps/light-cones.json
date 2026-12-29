@@ -11,6 +11,14 @@
         {
             "items": [
                 {
+                    "name": "no-shifts-on-rainy-days",
+                    "superimposition": 1
+                }
+            ]
+        },
+        {
+            "items": [
+                {
                     "name": "i-am-as-you-behold",
                     "superimposition": 1
                 }

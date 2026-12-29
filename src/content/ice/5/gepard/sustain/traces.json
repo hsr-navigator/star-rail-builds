@@ -10,28 +10,20 @@
         {
             "items": [
                 {
+                    "name": "basic",
+                    "note_group": "traces"
+                },
+                {
+                    "name": "skill",
+                    "note_group": "traces"
+                },
+                {
                     "name": "talent",
                     "note_group": "traces",
                     "note": {
                         "en": "Basic ATK, Skill, and Talent can be ignored.",
                         "ru": "Базовую атаку, навык и талант можно не прокачивать."
                     }
-                }
-            ]
-        },
-        {
-            "items": [
-                {
-                    "name": "skill",
-                    "note_group": "traces"
-                }
-            ]
-        },
-        {
-            "items": [
-                {
-                    "name": "basic",
-                    "note_group": "traces"
                 }
             ]
         }

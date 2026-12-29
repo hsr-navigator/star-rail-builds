@@ -3,6 +3,14 @@
         {
             "items": [
                 {
+                    "name": "no-shifts-on-rainy-days",
+                    "superimposition": 1
+                }
+            ]
+        },
+        {
+            "items": [
+                {
                     "name": "brighter-than-the-sun",
                     "superimposition": 1
                 }

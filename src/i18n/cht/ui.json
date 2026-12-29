@@ -1,4 +1,8 @@
 {
+    "Pinning": "正在釘選",
+    "Pin": "釘選",
+    "Unpin": "取消釘選",
+    "Click characters to pin or unpin. Turn pinning off to open builds.": "按角色來釘選或取消釘選。關閉釘選功能即可開啟配裝。",
     "Search shortcut banner": "使用 / 或 \\ 來快速瀏覽角色頁面",
     "Hide shortcut banner": "隱藏快捷欄",
     "Builds": "出裝",

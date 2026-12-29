@@ -12,7 +12,14 @@
             "atk%"
         ],
         "link_rope": [
-            "atk%"
+            "atk%",
+            {
+                "name": "err",
+                "note_group": "saber-err",
+                "note": {
+                    "en": "Energy Regeneration Rate is preferred if Saber is E6."
+                }
+            }
         ]
     }
 }

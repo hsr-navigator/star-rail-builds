@@ -1,0 +1,17 @@
+{
+    "main_stats": {
+        "body": [
+            "cr/cd"
+        ],
+        "feet": [
+            "atk%"
+        ],
+        "planar_sphere": [
+            "ice-dmg",
+            "atk%"
+        ],
+        "link_rope": [
+            "err"
+        ]
+    }
+}
