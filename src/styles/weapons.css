@@ -120,8 +120,8 @@
 
 .weapon-entry-image {
     display: grid;
-    width: 72px;
-    height: 72px;
+    width: 67.8px;
+    height: 94.5px;
     flex: 0 0 72px;
     place-items: center;
     border: 1px solid color-mix(in srgb, var(--weapon-rarity) 42%, transparent);
