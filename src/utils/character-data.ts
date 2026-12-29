@@ -118,6 +118,12 @@ type CharacterAffinitiveEidolon = Omit<CharacterEidolon, 'level'> & {
     tag?: string;
 };
 
+export type CharacterCustomSection = {
+    title: string;
+    after?: 'level_80_stats' | 'abilities' | 'global_passives' | 'major_traces' | 'affinitive_eidolon' | 'eidolons';
+    entries: Record<string, CharacterGlobalPassive>;
+};
+
 export type CharacterData = {
     id: string;
     name: string;
@@ -150,7 +156,8 @@ export type CharacterData = {
 
     aha_buffs?: Record<string, CharacterGlobalPassive>;
     affinitive_eidolon?: CharacterAffinitiveEidolon;
-    hidden_kit_sections?: Array<'affinitive_eidolon' | 'aha_buffs'>;
+    hidden_kit_sections?: string[];
+    custom_sections?: Record<string, CharacterCustomSection>;
     major_traces: Record<
         string,
         CharacterMajorTrace
@@ -236,6 +243,10 @@ type CharacterKitTranslation = {
     global_passives?: Record<string, Partial<CharacterGlobalPassive>>;
     aha_buffs?: Record<string, Partial<CharacterGlobalPassive>>;
     affinitive_eidolon?: Partial<CharacterAffinitiveEidolon>;
+    custom_sections?: Record<string, {
+        title?: string;
+        entries?: Record<string, Partial<CharacterGlobalPassive>>;
+    }>;
 
     major_traces?: Record<
         string,
@@ -632,6 +643,14 @@ function applyCharacterKitTranslation(
         aha_buffs: localizeKitEffects(
             character.aha_buffs,
             translation.aha_buffs,
+        ),
+
+        custom_sections: character.custom_sections && Object.fromEntries(
+            Object.entries(character.custom_sections).map(([id, section]) => [id, {
+                ...section,
+                title: translation.custom_sections?.[id]?.title ?? section.title,
+                entries: localizeKitEffects(section.entries, translation.custom_sections?.[id]?.entries) ?? {},
+            }]),
         ),
 
         affinitive_eidolon: character.affinitive_eidolon && {
