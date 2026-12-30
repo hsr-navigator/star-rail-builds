@@ -14,11 +14,11 @@
         "investment_priority": {
             "priority": {
                 "en": "E2 > E1 > S1",
-                "cht": "星魂1 > 光錐疊影1"
+                "cht": "星魂2 > 星魂1（性價比加金檔） > 光錐疊影1"
             },
             "details": {
                 "en": "- E2 makes her Summon, Sharkboo, use their Follow-Up ATK immediately after Ellen uses her Enhanced Basic ATK. Sharkboo also gains an additional stack of \"Shark's Gotta Bite\" for Ellen's Enhanced Basic ATK when they attack, Ellen also gains 40% CRIT DMG on her next Enhanced Basic ATK after Sharkboo attacks.\n- E1 makes it so she gains 4 stacks of \"Shark's Gotta Bite\" for her Enhanced Basic ATK at the start of her turn. Also if her Enhanced Basic ATK consumes 6 stacks of \"Shark's Gotta Bite\", she gets action advanced by 25%. Her Enhanced Basic ATK also gains extra Ice RES PEN.\n- S1 [[light-cone:no-shifts-on-rainy-days]] gives Ellen CRIT DMG%, ATK% and Energy Regeneration Rate, it additionally also gives DEF Ignore to her Basic ATKs and Ultimates.",
-                "cht": "- 星魂1除了讓艾蓮不再需要考慮是否決定用戰技或強化普攻，在攻擊頻率和傷害都有不小的提升。光錐則主要是下位替代也不少，自然不是最優先考慮。"
+                "cht": "- 艾蓮的星魂2能讓她的召喚物【鯊牙布】在艾蓮每一次發動強化普攻後都接著發動追加攻擊。【鯊牙布】每次攻擊也多疊加一層【咬合力】，同時使得艾蓮下一次強化普攻的暴擊傷害提高40%。\n- 星魂1能讓艾蓮每一回合開始時獲得4點【咬合力】，強化普攻冰屬性<ins>抗性穿透</ins>提高20%，並且消耗滿6點【咬合力】發動強化普攻後還有25%<ins>行動提前</ins>。除了讓艾蓮不再需要考慮是否決定用戰技或強化普攻，在攻擊頻率和傷害都有不小的提升。\n- [[light-cone:no-shifts-on-rainy-days]]提供了暴傷%、攻擊%和充能%加成，以及普攻和終結技的無視防御。光錐則主要是下位替代也不少，自然不是最優先考慮。"
             }
         }
     }
