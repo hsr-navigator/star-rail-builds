@@ -667,7 +667,7 @@
             "en": "At the start of the battle, the DMG dealt to all allies decreases by {{value}}% for 5 turn(s). At the same time, immediately restores HP to all allies equal to {{value}}% of the respective HP difference between the characters' Max HP and current HP.",
             "ru": "В начале боя урон, получаемый всеми союзниками, понижается на {{value}}% на 5 ходов. НР всех союзников восстанавливается на {{value}}% от разницы между их макс. НР и текущим НР.",
             "vn": "",
-            "cht": "戰鬥開始時，使我方全體受到的傷害降低{{value}}%，持續5回合。同時立即為我方全體回復等同於各自已損失生命值30%/35%/40%/45%/50%的生命值。"
+            "cht": "戰鬥開始時，使我方全體受到的傷害降低{{value}}%，持續5回合。同時立即為我方全體回復等同於各自已損失生命值{{value}}%的生命值。"
         },
         "s1": [
             8,
