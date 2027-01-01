@@ -770,7 +770,7 @@
       "en": "Increase the wearer's ATK by {{value}}%. For every 1 different Weakness Type an enemy target has, increase the DMG dealt to it by the wearer by {{value}}%. Up to a max of 7 Weakness Types can be taken into account for this effect.",
       "ru": "Сила атаки владельца повышается на {{value}}%. За каждый имеющийся у противника тип уязвимости наносимый владельцем урон повышается на {{value}}%. Этот эффект может складываться до 7 раз.",
       "vn": "Khiến tấn công của người trang bị tăng {{value}}%. Mỗi khi mục tiêu phe địch có 1 Điểm Yếu thuộc tính khác nhau, thì sát thương người trang bị gây ra cho kẻ đó tăng {{value}}%, tối đa tính 7 Điểm Yếu.",
-      "cht": "使裝備者的攻擊力提高{{value}}%。敵方目標每擁有1個不同屬性的弱點，裝備者對其造成的傷害提高，最多計入7個。"
+      "cht": "使裝備者的攻擊力提高{{value}}%。敵方目標每擁有1個不同屬性的弱點，裝備者對其造成的傷害提高{{value}}%，最多計入7個。"
     },
     "s1": [
       8,
