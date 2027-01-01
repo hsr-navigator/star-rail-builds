@@ -184,7 +184,7 @@
       "min_level": 1,
       "max_level": 12,
       "default_level": 10,
-      "description_template": "進入戰鬥時，獲得1點【爐心共鳴】。我方任意目標施放終結技時，Saber造成的傷害提高{{scaling1}}%，持續3回合，並獲得1點【爐心共鳴】。每消耗1點【爐心共鳴】為Saber固定恢復8.0點能量。",
+      "description_template": "進入戰鬥時，獲得1點【爐心共鳴】。我方任意目標施放終結技時，Saber造成的傷害提高{{scaling1}}%，持續2回合，並獲得3點【爐心共鳴】。每消耗1點【爐心共鳴】為Saber固定恢復8.0點能量。",
       "scaling": {
         "scaling1": [
           30.0,
