@@ -756,7 +756,7 @@
             "en": "Increases the wearer's CRIT Rate by {{value}}%. At the start of battle or for every 4 instance(s) of Follow-Up ATK the wearer uses, the wearer gains \"Umbra Devourer,\" lasting for 3 turn(s). While the wearer holds \"Umbra Devourer,\" increases ATK by {{value}}% and increases the DMG taken by all enemies by {{value}}%. Effects of the same type cannot stack.",
             "ru": "Крит. шанс владельца повышается на {{value}}%. В начале боя или каждый раз, когда владелец выполняет 4 бонус-атаки, владелец получает статус Укус тени, который длится 3 хода. Пока владелец обладает статусом Укус тени, его сила атаки повышается на {{value}}%, а получаемый всеми противниками урон повышается на {{value}}%. Эффекты подобного типа не могут складываться.",
             "vn": "Tỷ Lệ Bạo Kích của người trang bị tăng {{value}}%. Khi bắt đầu chiến đấu hoặc mỗi khi người trang bị tích lũy thi triển 4 lần Đòn Đánh Theo Sau, sẽ khiến người trang bị nhận \"Nuốt Ảnh\", duy trì 3 hiệp. Khi người trang bị sở hữu \"Nuốt Ảnh\", Tấn Công tăng {{value}}%, đồng thời khiến sát thương phải chịu của toàn bộ phe địch tăng {{value}}%, hiệu ứng cùng loại không thể cộng dồn.",
-            "cht": "使裝備者的暴擊率提高 {{value}}%。戰鬥開始時或裝備者每累積發動4次追加攻擊，便使裝備者獲得【影噬】.，持續3回合。當裝備者持有【影噬】時，攻擊力提高{{value}}%，並使敵方全體受到的傷害提高，同類效果無法疊加。"
+            "cht": "使裝備者的暴擊率提高 {{value}}%。戰鬥開始時或裝備者每累積發動4次追加攻擊，便使裝備者獲得【影噬】，持續3回合。當裝備者持有【影噬】時，攻擊力提高{{value}}%，並使敵方全體受到的傷害提高{{value}}%，同類效果無法疊加。"
         },
         "s1": [
             18,
