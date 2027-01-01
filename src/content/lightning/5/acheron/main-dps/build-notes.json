@@ -1,19 +1,23 @@
 {
     "best": true,
     "name": {
-        "en": "Main DPS"
+        "en": "Main DPS",
+        "cht": "主C"
     },
     "notes": [],
     "overview": {
         "summary": {
-            "en": "- Acheron is an Ultimate-focused DPS who excels with teammates who can frequently apply debuffs to enemies.\n- Acheron uses a unique Ultimate resource called Slashed Dream. Her Ultimate becomes available at nine stacks, and she can store up to 12. Her skill grants an additional Slashed Dream stack, and she gains stacks whenever allies apply debuffs to enemies, up to one stack per action.\n- Acheron's performance is <b>heavily</b> reliant on Mortenax Blade or E2 Silver Wolf for damage amplification and frequent debuff application.\n- Despite her A4 trace, Acheron Best in Slot team does not require two other Nihility teammates."
+            "en": "- Acheron is an Ultimate-focused DPS who excels with teammates who can frequently apply debuffs to enemies.\n- Acheron uses a unique Ultimate resource called Slashed Dream. Her Ultimate becomes available at nine stacks, and she can store up to 12. Her skill grants an additional Slashed Dream stack, and she gains stacks whenever allies apply debuffs to enemies, up to one stack per action.\n- Acheron's performance is <b>heavily</b> reliant on Mortenax Blade or E2 Silver Wolf for damage amplification and frequent debuff application.\n- Despite her A4 trace, Acheron Best in Slot team does not require two other Nihility teammates.",
+            "cht": "- 黃泉是個以終結技為主要輸出的主C，與能高頻為敵人掛上負面效果的隊友高度契合。\n- 黃泉的終結技用的是特殊資源，叫【殘夢】。當【殘夢】達到9層時可激活終結技，加上溢出3層最多可存12層【殘夢】。她能通過施放戰技獲得1層【殘夢】，也可通過隊友每次行動為敵人掛上負面效果時獲得1層【殘夢】。\n- 現階段的黃泉表現<b>高度</b>依賴千冶·刃或星魂2的銀狼來提高輸出和高頻上負面效果。\n- 即使額外能力【奈落】有提到額外倍率，她目前最優配隊並不剛需兩名虛無隊友，至少有千冶·刃和另外的強力隊友就行。\n- 她的<ins>奇緣星魂</ins>提供了多一個<ins>追加攻擊</ins>手段，能造成群體傷害的同時還多疊1層【殘夢】，並且每回合能觸發一次。"
         },
         "investment_priority": {
             "priority": {
-                "en": "E2 ≥ S1 > E1"
+                "en": "E2 ≥ S1 > E1",
+                "cht": "星魂2 ≥ 疊影1 > 星魂1"
             },
             "details": {
-                "en": "- E2 allows her to fully max out her A4's Trace bonus with only one other Nihility teammate in the team, opening up her team options, as well as providing an additional Slashed Dream stack on her turn.\n- S1 [[light-cone:along-the-passing-shore]] provides herself a large personal damage boost and is a strong Light Cone that often outperforms her other options.\n- E1 provides extra CRIT Rate for her Ultimate."
+                "en": "- E2 allows her to fully max out her A4's Trace bonus with only one other Nihility teammate in the team, opening up her team options, as well as providing an additional Slashed Dream stack on her turn.\n- S1 [[light-cone:along-the-passing-shore]] provides herself a large personal damage boost and is a strong Light Cone that often outperforms her other options.\n- E1 provides extra CRIT Rate for her Ultimate.",
+                "cht": "- 星魂2讓她的額外能力【奈落】的完整增幅效果只需要攜帶1名虛無隊友，提高配隊自由度，並且在回合開始時多加一層【殘夢】，提高輸出頻率。\n- 疊影1的《[[light-cone:along-the-passing-shore]]》提高她不俗的個人傷害。\n- 星魂1簡單來說就是提高暴擊率，不建議單獨補這個星魂。"
             }
         }
     }
