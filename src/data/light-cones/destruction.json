@@ -272,7 +272,7 @@
             "en": "Greatly increases the wearer's chance of getting attacked and increases CRIT DMG by {{value}}%. After the wearer uses Ultimate, receives 1 stack of \"Firedance\", lasting for 2 turns and stacking up to 2 time(s). Each stack of \"Firedance\" increases the DMG dealt by the wearer's Follow-Up ATK by {{value}}%.",
             "ru": "Шанс владельца быть атакованным противниками значительно повышается. Его крит. урон также повышается на {{value}}%.  После использования сверхспособности владелец получает 1 ур. статуса Огненный танец на 2 хода. Этот эффект может складываться до 2 раз. Каждый уровень статуса Огненный танец повышает наносимый бонус-атакой владельца урон на {{value}}%.",
             "vn": "Tăng mạnh xác suất người trang bị chịu tấn công, Sát Thương Bạo Kích tăng {{value}}%. Sau khi người trang bị thi triển Tuyệt Kỹ, sẽ nhận được 1 tầng Hỏa Vũ, duy trì 2 hiệp, tối đa cộng dồn 2 tầng. Mỗi tầng Hỏa Vũ khiến sát thương do Đòn Đánh Theo Sau của người trang bị gây ra tăng {{value}}%.",
-            "cht": "使裝備者受到攻擊的機率大幅提高，暴擊傷害提高{{value}}%。當裝備者施放終結技後，獲得1層【火舞】，持續2回合，最多疊加1層。每層【火舞】使裝備者追加攻擊造成的傷害提高{{value}}%。"
+            "cht": "使裝備者受到攻擊的機率大幅提高，暴擊傷害提高{{value}}%。當裝備者施放終結技後，獲得1層【火舞】，持續2回合，最多疊加2層。每層【火舞】使裝備者追加攻擊造成的傷害提高{{value}}%。"
         },
         "s1": [
             36,
@@ -462,7 +462,7 @@
             "en": "Increases the wearer's CRIT DMG by {{value}}%. When an ally (excluding the wearer) gets attacked or loses HP, the wearer gains 1 stack of Eclipse, up to a max of 3 stack(s). Each stack of Eclipse increases the DMG of the wearer's next attack by {{value}}%. When 3 stack(s) are reached, additionally enables that attack to ignore {{value}}% of the enemy's DEF. This effect will be removed after the wearer uses an attack.",
             "ru": "Крит. урон владельца повышается на {{value}}%. Когда союзник получает атаку или теряет НР, владелец получает 1 ур. статуса Лунное затмение, до макс. 3 ур. Каждый уровень этого статуса повышает урон следующей атаки владельца на {{value}}%. Достижение 3 ур. статуса Лунное затмение позволяет этой атаке проигнорировать {{value}}% защиты противника. Этот эффект снимается после выполнения владельцем атаки.",
             "vn": "Tăng {{value}}% Sát Thương Bạo Kích của người trang bị. Sau khi đồng đội bị tấn công hoặc tiêu hao HP, người trang bị sẽ nhận 1 tầng Nguyệt Thực, tối đa cộng dồn 3 tầng. Mỗi tầng Nguyệt Thực khiến sát thương gây ra ở lần tấn công kế tiếp của người trang bị tăng {{value}}%. Khi cộng dồn đủ 3 tầng sẽ khiến lần tấn công này bỏ qua {{value}}% phòng thủ của mục tiêu. Hiệu ứng này sẽ bị giải trừ sau khi người trang bị thi triển tấn công.",
-            "cht": "使裝備者的暴擊傷害提高{{value}}%。當隊友受到攻擊或消耗生命值後，裝備者獲得1層【月蝕】，最多疊加1層。每層【月蝕】使裝備者下一次攻擊造成的傷害提高{{value}}%。疊滿3層時，額外使該次攻擊無視目標{{value}}%的防禦力。該效果在裝備者發動攻擊後解除。"
+            "cht": "使裝備者的暴擊傷害提高{{value}}%。當隊友受到攻擊或消耗生命值後，裝備者獲得1層【月蝕】，最多疊加3層。每層【月蝕】使裝備者下一次攻擊造成的傷害提高{{value}}%。疊滿3層時，額外使該次攻擊無視目標{{value}}%的防禦力。該效果在裝備者發動攻擊後解除。"
         },
         "s1": [
             20,
