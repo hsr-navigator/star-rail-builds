@@ -124,7 +124,7 @@
       "type": "終結技",
       "name": "詩的「。」誓約的「∞」",
       "tag": "召喚",
-      "energy_cost": "12點【追憶】",
+      "energy_cost": "24點【追憶】",
       "min_level": 1,
       "max_level": 12,
       "default_level": 10,
