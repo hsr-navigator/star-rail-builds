@@ -200,7 +200,7 @@
         "min_level": 1,
         "max_level": 7,
         "default_level": 6,
-        "description_template": "對敵方單體造成 {{scaling1}}% 攻擊力的雷屬性傷害，對其相鄰目標造成 {{scaling1}}% 攻擊力的雷屬性傷害。",
+        "description_template": "對敵方單體造成 {{scaling1}}% 攻擊力的雷屬性傷害，對其相鄰目標造成 {{scaling2}}% 攻擊力的雷屬性傷害。",
         "scaling": {
           "scaling1": [
             55,
