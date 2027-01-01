@@ -559,15 +559,6 @@
             "description_template": "When Demiurge uses Memosprite Skill, grants \"Ode to Earth\" to Dan Heng • Permansor Terrae, and enables the next 3 attack(s) of \"Souldragon\" to deal Additional DMG of the Bondmate's Type, equal to {{scaling1}}% of the Bondmate's Shield Effect. When Dan Heng • Permansor Terrae holds \"Ode to Earth,\" the \"Bondmate\" deals {{scaling2}}% increased DMG. When used on Dan Heng • Permansor Terrae, advances Souldragon's action by 100%. Souldragon's next action gains the enhancement effect of Dan Heng • Permansor Terrae's Ultimate and the Shield Effect provided by Souldragon is 150.0% of its original Shield Effect. Does not consume the enhancement number of Dan Heng • Permansor Terrae's Ultimate.",
             "scaling": {
               "scaling1": [
-                12,
-                14.4,
-                16.8,
-                19.2,
-                21.6,
-                24,
-                26.4
-              ],
-              "scaling2": [
                 40,
                 48,
                 56,
@@ -575,6 +566,15 @@
                 72,
                 80,
                 88
+              ],
+              "scaling2": [
+                12,
+                14.4,
+                16.8,
+                19.2,
+                21.6,
+                24,
+                26.4
               ]
             }
           },
