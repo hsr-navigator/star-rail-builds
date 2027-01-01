@@ -317,7 +317,7 @@
                     "type": "助戰技",
                     "name": "同行協議：殲破",
                     "tag": "群體攻擊",
-                    "description_template": "進入【同行協議：裁決】狀態。我方全體暴擊傷害提高{{crit_damage_increase}}%，戰技造成的暴擊傷害額外提高 {{crit_damage_increase}}%。我放每命中1名敵方目標便可獲得1點充能，當充能達到9點後消耗所有充能，姬子·啟行立即對敵方施放1次無消耗的助戰技。本次助戰技無法獲得充能。",
+                    "description_template": "進入【同行協議：殲破】狀態。我方全體暴擊傷害提高{{crit_damage_increase}}%，戰技造成的暴擊傷害額外提高 {{crit_damage_increase}}%。我放每命中1名敵方目標便可獲得1點充能，當充能達到9點後消耗所有充能，姬子·啟行立即對敵方施放1次無消耗的助戰技。本次助戰技無法獲得充能。",
                     "scaling": {
                         "crit_damage_increase": [
                             50,
