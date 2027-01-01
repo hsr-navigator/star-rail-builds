@@ -136,7 +136,7 @@
             "en": "Increases the wearer's DEF by {{value}}%. When the wearer uses an Elation Skill on all allies, increases DMG taken by all enemies by {{value}}%, lasting for 3 turn(s). Regenerates a fixed 10 Energy for the wearer, and restores HP equal to {{value}}% of the wearer's DEF for all allies.",
             "ru": "Повышает защиту владельца на {{value}}%. Когда владелец использует навык Радости на всех союзниках, получаемый всеми противниками урон повышается на {{value}}% на 3 хода, владелец восстанавливает фиксированные 10 ед. энергии, а все союзники восстанавливают НР в размере {{value}}% от защиты владельца.",
             "vn": "Tăng {{value}}% Phòng Thủ của người trang bị. Khi người trang bị thi triển Kỹ Năng Vui Vẻ lên toàn phe ta, khiến sát thương toàn phe địch phải chịu tăng {{value}}%, duy trì 3 hiệp, hồi cố định 10 điểm Năng Lượng cho người trang bị, đồng thời hồi cho toàn phe ta lượng HP bằng {{value}}% Phòng Thủ của người trang bị.",
-            "cht": "使裝備者的防禦力提高{{value}}%。裝備者對我方全體施放歡愉技時，使敵方全體受到的傷害提高{{value}}%，持續3回合，為裝備者固定恢復10點能量，並為我方全體回復等同於裝備者防禦力的生命值。"
+            "cht": "使裝備者的防禦力提高{{value}}%。裝備者對我方全體施放歡愉技時，使敵方全體受到的傷害提高{{value}}%，持續3回合，為裝備者固定恢復10點能量，並為我方全體回復等同於裝備者防禦力{{value}}%的生命值。"
         },
         "s1": [
             48,
@@ -182,7 +182,7 @@
             "en": "Increases the wearer's CRIT DMG by {{value}}%. While the wearer is on the field, for every Elation character on the team, increases the Skill Point upper limit by 1, up to a max increase of 3. For every 1 Skill Point the wearer consumes, ignores {{value}}% of enemy targets' DEF when this unit deals Elation DMG, stacking up to 4 times. If 4 or more Skill Points are consumed in the same turn, the wearer gains \"Stream Promo,\" which increases all allies' Elation by {{value}}%. Light Cone effects of the same type cannot stack.",
             "ru": "Повышает крит. урон владельца на {{value}}%. Когда владелец находится на поле боя, за каждого персонажа Пути Радости в отряде максимум очков навыков повышается на 1, но не более чем на 3. Каждый раз, когда владелец расходует 1 очко навыков, наносимый им урон Радости игнорирует {{value}}% защиты цели. Может складываться до 4 раз. Если в этот же ход израсходовано 4 или более оч. навыков, то владелец получает Продвижение стрима: Радость всех союзников повышается на {{value}}%. Одинаковые эффекты Световых конусов не складываются.",
             "vn": "Khiến Sát Thương Bạo Kích của người trang bị tăng {{value}}%. Khi người trang bị ở trong trận, trong đội cứ có 1 nhân vật vận mệnh \"Vui Vẻ\", thì giới hạn Điểm Chiến Kỹ sẽ tăng 1 điểm, tối đa tăng 3 điểm; Mỗi khi người trang bị tiêu hao 1 Điểm Chiến Kỹ sẽ khiến Sát Thương Vui Vẻ bản thân gây ra bỏ qua {{value}}% Phòng Thủ của mục tiêu phe địch, tối đa cộng dồn 4 tầng, nếu tiêu hao từ 4 Điểm Chiến Kỹ trở lên trong cùng 1 hiệp, sẽ khiến người trang bị nhận được \"Đẩy Stream\". Khi người trang bị sở hữu \"Đẩy Stream\", Độ Vui Vẻ của toàn phe ta tăng {{value}}%. Hiệu ứng Nón Ánh Sáng cùng loại không thể cộng dồn.",
-            "cht": "使裝備者的爆擊傷害提高{{value}}%。裝備者在場時，隊伍中每有1名「歡愉」命途的角色，戰技點上限提高1點，最多提高3點；裝備者每消耗1個戰技點使自身造成的歡愉傷害無視敵方目標{{value}}%的防禦力，最多可推4層，只有在同一回合內則可推裝備者持有【推流】時，我方全體歡愉度提高{{value}}%。同類光錐效果無法疊加。"
+            "cht": "使裝備者的爆擊傷害提高{{value}}%。裝備者在場時，隊伍中每有1名「歡愉」命途的角色，戰技點上限提高1點，最多提高3點；裝備者每消耗1個戰技點使自身造成的歡愉傷害無視敵方目標{{value}}%的防禦力，最多疊加4層，若在同一回合內消耗大於等於4個戰技點則使裝備者獲得【流量宣傳】。裝備者持有【流量宣傳】時，我方全體歡愉度提高{{value}}%。同類光錐效果無法疊加。"
         },
         "s1": [
             48,
