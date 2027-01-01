@@ -68,7 +68,7 @@
             "default_level": 10,
             "description_template": "Receives 2 stack(s) of \"Fighting Will,\" with a 100% base chance to increase one designated enemy target's DMG received by {{vuln}}% for 3 turn(s). Then, deals Physical DMG equal to {{ult_dmg}}% of Luka's ATK to the target.",
             "scaling": {
-                "vuln": [12.0, 12.8, 13.6, 14.4, 15.2, 16.0, 17.0, 18.0, 19.0, 20.0, 20.8, 20.16],
+                "vuln": [12.0, 12.8, 13.6, 14.4, 15.2, 16.0, 17.0, 18.0, 19.0, 20.0, 20.8, 21.6],
                 "ult_dmg": [198.0, 211.2, 224.4, 237.6, 250.8, 264.0, 280.5, 297.0, 313.5, 330.0, 343.2, 356.4]
             }
         },
