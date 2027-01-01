@@ -8,14 +8,16 @@
             "name": "spd",
             "recommended": "101",
             "note": {
-                "en": "This build does not require [[stat:spd]]."
+                "en": "This build does not require [[stat:spd]].",
+                "cht": "這個配裝不需要堆[[stat:spd]]。"
             }
         },
         {
             "name": "cr",
             "recommended": "88%",
             "note": {
-                "en": "Assuming Acheron is at E0, [[set:eagle]] and [[set:izumo]] are being used. At E1+, aim for 70% [[stat:cr]] instead. Otherwise adjust accordingly, for 100% [[stat:cr]] in combat."
+                "en": "Assuming Acheron is at E0, [[set:eagle]] and [[set:izumo]] are being used. At E1+, aim for 70% [[stat:cr]] instead. Otherwise adjust accordingly, for 100% [[stat:cr]] in combat.",
+                "cht": "這是以黃泉0星魂，並且配戴[[set:eagle]]和[[set:izumo]]為前提。星魂1起則堆70%[[stat:cr]]。最主要都是以實戰百暴為主。"
             }
         },
         {
