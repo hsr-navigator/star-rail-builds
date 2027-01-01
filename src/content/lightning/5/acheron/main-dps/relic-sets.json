@@ -8,7 +8,8 @@
                             "name": "eagle",
                             "pieces": 4,
                             "note": {
-                                "en": "Best in Slot when used with Mortenax Blade."
+                                "en": "Best in Slot when used with Mortenax Blade.",
+                                "cht": "星魂2的千冶·刃組隊時最適配。"
                             }
                         }
                     ]
@@ -24,7 +25,8 @@
                             "pieces": 4,
                             "note_group": "fua",
                             "note": {
-                                "en": "Viable when used with E2 Mortenax Blade."
+                                "en": "Viable when used with E2 Mortenax Blade.",
+                                "cht": "與星魂2的千冶·刃組隊時可選。"
                             }
                         }
                     ]
@@ -82,7 +84,8 @@
                             "pieces": 2,
                             "note_group": "e2-mblade-bis",
                             "note": {
-                                "en": "Best in Slot when used with E2 Mortenax Blade."
+                                "en": "Best in Slot when used with E2 Mortenax Blade.",
+                                "cht": "與星魂2的千冶·刃組隊時表現最好。"
                             }
                         }
                     ]
