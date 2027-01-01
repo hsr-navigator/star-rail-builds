@@ -74,23 +74,6 @@
             "description_template": "Deals Wind DMG to a single target enemy, up to {{scaling1}}% of Feixiao's ATK. During this time, can ignore Weakness Type to reduce the target's Toughness. When the target is not Weakness Broken, Feixiao's Weakness Break Efficiency increases by 100%. During the attack, Feixiao first launches \"Boltsunder Blitz\" or \"Waraxe Skyward\" on the target, for a total of 6 time(s). At the end, deals Wind DMG equal to {{scaling2}}% of Feixiao's ATK to the target.",
             "scaling": {
                 "scaling1": [
-                    96,
-                    102.4,
-                    108.8,
-                    115.2,
-                    121.6,
-                    128,
-                    136,
-                    144,
-                    152,
-                    160,
-                    166.4,
-                    172.8,
-                    179.2,
-                    185.6,
-                    192
-                ],
-                "scaling2": [
                     402,
                     431.8,
                     461.6,
@@ -106,6 +89,23 @@
                     789.4,
                     819.2,
                     849
+                ],
+                "scaling2": [
+                    96,
+                    102.4,
+                    108.8,
+                    115.2,
+                    121.6,
+                    128,
+                    136,
+                    144,
+                    152,
+                    160,
+                    166.4,
+                    172.8,
+                    179.2,
+                    185.6,
+                    192
                 ]
             },
             "variants": [
