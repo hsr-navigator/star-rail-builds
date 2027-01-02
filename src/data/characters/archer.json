@@ -46,21 +46,13 @@
             "min_level": 1,
             "max_level": 12,
             "default_level": 10,
-            "description_template": "Enters the \"Circuit Connection\" state. Deals Quantum DMG equal to {{damage}}% of Archer's ATK to one designated enemy. After using Skill in the \"Circuit Connection\" state, the current turn does not end, and the DMG dealt by Archer's Skill increases by 100%. This effect can stack up to 2 time(s), lasting until he exits the \"Circuit Connection\" state. After actively using Skill 5 time(s) or when Skill Points are insufficient to use Skill again, exits the \"Circuit Connection\" state. After all enemy targets have been defeated in each wave, exits the \"Circuit Connection\" state.",
+            "description_template": "Enters the \"Circuit Connection\" state. Deals Quantum DMG equal to {{damage}}% of Archer's ATK to one designated enemy. After using Skill in the \"Circuit Connection\" state, the current turn does not end, and the DMG dealt by Archer's Skill increases by {{dmg_buff}}. This effect can stack up to 2 time(s), lasting until he exits the \"Circuit Connection\" state. After actively using Skill 5 time(s) or when Skill Points are insufficient to use Skill again, exits the \"Circuit Connection\" state. After all enemy targets have been defeated in each wave, exits the \"Circuit Connection\" state.",
             "scaling": {
                 "damage": [
-                    180.0,
-                    198.0,
-                    216.0,
-                    234.0,
-                    252.0,
-                    270.0,
-                    292.5,
-                    315.0,
-                    337.5,
-                    360.0,
-                    378.0,
-                    396.0
+                    180.0, 198.0, 216.0, 234.0, 252.0, 270.0, 292.5, 315.0, 337.5, 360.0, 378.0, 396.0
+                ],
+                "dmg_buff": [
+                    60, 64, 68, 72, 76, 80, 85, 90, 95, 100, 104, 108
                 ]
             }
         },
@@ -77,18 +69,7 @@
             "description_template": "Deals Quantum DMG equal to {{damage}}% of Archer's ATK to one designated enemy and gains 2 point(s) of Charge, up to a maximum of 4.",
             "scaling": {
                 "damage": [
-                    500.0,
-                    550.0,
-                    600.0,
-                    650.0,
-                    700.0,
-                    750.0,
-                    812.5,
-                    875.0,
-                    937.5,
-                    1000.0,
-                    1060.0,
-                    1120.0
+                    600, 640, 680, 720, 760, 800, 850, 900, 950, 1000, 1040, 1080
                 ]
             }
         },
