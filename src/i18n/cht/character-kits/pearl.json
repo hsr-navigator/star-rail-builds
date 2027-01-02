@@ -178,7 +178,7 @@
         "talent": {
             "type": "天賦",
             "name": "吞納沙礫，重塑生機",
-            "tag": "Defense",
+            "tag": "防禦",
             "min_level": 1,
             "max_level": 12,
             "default_level": 10,
@@ -223,7 +223,7 @@
     },
     "stat_bonuses": [
         {
-            "stat": "防御加強",
+            "stat": "防禦加強",
             "value": "+22.5%"
         },
         {
